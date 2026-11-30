@@ -28,6 +28,7 @@ PNL = re.compile(r'P&L: ([+\-][\d.]+) pts')
 TRD = re.compile(r'Trend: (\w+)(?: \(raw: (\w+)\))?')
 RIDE = re.compile(r'RIDE SIGNAL (LONG|SHORT) @ ([\d.]+) \| ATR ([\d.]+)')
 ATRL = re.compile(r'ATR: ([\d.]+)')
+BRK = re.compile(r'Bracket placed: SL #\d+ @ ([\d.]+) \| TP #\d+ @ ([\d.]+)')
 SHD = re.compile(r'SHADOW WOULD BLOCK (?:LONG|SHORT): (.+)')
 
 
@@ -97,12 +98,16 @@ def parse(folder):
                               shadow=shadows.get(m.group(3), []))
                 exit_fills = []
                 continue
+            m = BRK.search(ln)
+            if m and open_t and 'sl' not in open_t:
+                open_t['sl'] = float(m.group(1)); open_t['tp'] = float(m.group(2))
             m = FPX.search(ln)
             if m and open_t:
                 exit_fills.append(float(m.group(2)))
             m = EXT.search(ln)
             if m and open_t:
                 open_t['exit_reason'] = m.group(3).strip()
+                open_t['exit_time'] = bar['t']
                 # fake-fill check: any exit fill price outside the last few bars' range
                 lo = min(b['l'] for b in prev_bars); hi = max(b['h'] for b in prev_bars)
                 pending = (open_t, list(exit_fills), lo, hi)
@@ -144,6 +149,39 @@ def simulate_rides(since=None, max_per_day=3, trail_k=3.0):
                 pts = sg * (bars[-1]['c'] - entry)
             out.append(dict(date=d, time=t, side=side, pts=round(pts / 0.25) * 0.25))
             busy = j + 2; n += 1
+    return out
+
+
+def simulate_brackets(trades):
+    """For every Trailing Stop exit, replay what the ORIGINAL bracket (the SL/TP
+    placed at fill) would have done with no trail: walk bars after the entry bar
+    until SL or TP is touched. Same bar touches both -> counted as SL (worst case).
+    Flat at the 14:55 bar close. If the log ends first, the trade is 'open'.
+    Each trade is replayed on its own, so it ignores that holding longer could
+    have blocked later trades. Bar-level, so treat it as an estimate."""
+    out = []
+    for t in trades:
+        if t.get('exit_reason') != 'Trailing Stop' or 'sl' not in t:
+            continue
+        rd = RIDE_DAYS.get(t['date'])
+        if not rd:
+            continue
+        bars = [rd['bars'][k] for k in sorted(rd['bars']) if k > t['time']]
+        L = t['side'] == 'LONG'; sg = 1 if L else -1
+        res, how, when = None, 'open', None
+        for b in bars:
+            hit_sl = (b['l'] <= t['sl']) if L else (b['h'] >= t['sl'])
+            hit_tp = (b['h'] >= t['tp']) if L else (b['l'] <= t['tp'])
+            if hit_sl:
+                res, how, when = sg * (t['sl'] - t['entry']), 'SL', b['t']; break
+            if hit_tp:
+                res, how, when = sg * (t['tp'] - t['entry']), 'TP', b['t']; break
+            if b['t'] >= '14:55':
+                res, how, when = sg * (b['c'] - t['entry']), 'EOD', b['t']; break
+        if res is None and bars:
+            res = sg * (bars[-1]['c'] - t['entry'])   # log ended: mark-to-last-bar
+        out.append(dict(date=t['date'], time=t['time'], side=t['side'], trail=t['pts'],
+                        bracket=res, how=how, when=when))
     return out
 
 
@@ -219,6 +257,24 @@ def main():
         print(line('  rides', stats([r['pts'] for r in rides], a.cost)))
         for r in rides[-8:]:
             print(f"      {r['date']} {r['time']} {r['side']:5} {r['pts']:+6.2f}")
+
+    br = simulate_brackets(T)
+    if br:
+        done = [b for b in br if b['how'] != 'open']
+        n_tp = sum(1 for b in done if b['how'] == 'TP'); n_sl = sum(1 for b in done if b['how'] == 'SL')
+        n_eod = sum(1 for b in done if b['how'] == 'EOD'); n_open = len(br) - len(done)
+        print('\n  Shadow BRACKET vs TRAIL (trail exits replayed with the original SL/TP, no trail):')
+        print(f"    {len(br)} trail exits | bracket would have hit TP {n_tp}, SL {n_sl}, EOD {n_eod}, "
+              f"unresolved (log ended) {n_open}")
+        if done:
+            tr = sum(b['trail'] for b in done); bk = sum(b['bracket'] for b in done)
+            print(f"    resolved only: trail {tr:+.2f} pts vs bracket {bk:+.2f} pts  "
+                  f"-> bracket {'better' if bk > tr else 'worse'} by {abs(bk - tr):.2f}")
+        for b in br[-10:]:
+            bk = f"{b['bracket']:+6.2f}" if b['bracket'] is not None else '   n/a'
+            print(f"      {b['date']} {b['time']} {b['side']:5} trail {b['trail']:+6.2f} | bracket {bk} "
+                  f"({b['how']}{' @ ' + b['when'] if b['when'] else ''})")
+        print('    (each trade replayed alone: ignores trades a longer hold would have blocked)')
 
     sus = [t for t in T if t.get('suspect')]
     if sus:
