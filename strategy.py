@@ -1164,8 +1164,9 @@ class GridStrategy:
     # TREND-DAY FLAG / LOCKOUT / SHADOW RIDE (added 2026-11-02)
     # Backtest Aug-Nov (51 days): bot was -116 pts on 8 trend days, +159 on
     # range days. Lockout = stop trading against the day once price is
-    # trend_day_min_move pts from the 8:30 open AND net move / day range >=
-    # trend_day_min_clean, checked from 9:30 CT. +45 pts since Aug, +2.5 in
+    # trend_day_min_move pts from the 8:30 open AND distance from the opposite
+    # extreme / day range >= trend_day_min_clean (was net move / range until
+    # 12/14), checked from 9:30 CT. +45 pts since Aug, +2.5 in
     # Aug-Sep (doesn't hurt the good fades). Ride signals are logged only.
     # -------------------------------------------------------------------------
     def _update_rth(self, bar: Dict) -> None:
@@ -1204,10 +1205,19 @@ class GridStrategy:
             return
         start = getattr(self.config, 'trend_day_start_ct', (9, 30))
         min_move = getattr(self.config, 'trend_day_min_move', 30.0)
-        min_clean = getattr(self.config, 'trend_day_min_clean', 0.5)
+        min_clean = getattr(self.config, 'trend_day_min_clean', 0.7)
         net = bar['close'] - self._rth_open
         rng = self._rth_high - self._rth_low
-        clean = abs(net) / rng if rng > 0 else 0.0
+        # 2026-12-14: clean = how far price sits from the OPPOSITE extreme, as a
+        # share of the day range (1.0 = at the low on a down day). The old
+        # |net| / range let an early counter-spike (12/14: +41 at 8:49) inflate
+        # the range so the flag missed two late longs 50+ pts down. Replay
+        # Apr-Dec at 0.7: same blocks as the old rule on every day except 4/7
+        # (+$6,000 winner no longer blocked) and 12/14 (both losers blocked).
+        if rng > 0:
+            clean = (bar['close'] - self._rth_low) / rng if net > 0 else (self._rth_high - bar['close']) / rng
+        else:
+            clean = 0.0
         flag = 0
         if (ct.hour, ct.minute) >= tuple(start) and abs(net) >= min_move and clean >= min_clean:
             flag = 1 if net > 0 else -1

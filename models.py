@@ -313,7 +313,7 @@ def get_scalp_config() -> StrategyConfig:
         trailing_stop_pct=0.07,
         trailing_activation_pts=7.5,
         trailing_distance_pts=1.5,
-        use_trailing_stop=True,
+        use_trailing_stop=False,
         max_loss_per_day_pct=100.0,
         trend_confirmation_bars=2,
         use_trend_reversal_exit=False,

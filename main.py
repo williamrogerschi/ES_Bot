@@ -82,7 +82,7 @@ def print_banner(config):
         print(f"   • Daily loss limit: {config.max_loss_per_day_pct}% of equity")
     if getattr(config, 'use_trend_day_lockout', True):
         print(f"   • Trend-day lockout: {getattr(config, 'trend_day_min_move', 30.0):.0f}+ pts from 8:30 open, "
-              f"clean >= {getattr(config, 'trend_day_min_clean', 0.5)}, from 9:30 CT")
+              f"clean >= {getattr(config, 'trend_day_min_clean', 0.7)}, from 9:30 CT")
     if getattr(config, 'use_trend_ride_shadow', True):
         print("   • Trend ride: SHADOW (logged, not traded)")
     print("=" * 60)

@@ -1,0 +1,3406 @@
+Logging to: es_bot_20261214_092446.log
+
+============================================================
+📈 MODE: SCALP
+   • Contracts: 10 (5 when ATR is high)
+   • SL: 2.0x ATR (min 8.0 pts) | TP: 3.0x ATR
+   • Trailing stop: off
+   • Daily loss limit: $12,000 (no new entries after)
+   • Trend-day lockout: 30+ pts from 8:30 open, clean >= 0.5, from 9:30 CT
+   • Trend ride: SHADOW (logged, not traded)
+============================================================
+✓ Connected to IBKR (paper) - clientId=10
+✓ Front-month contract: ESZ6 expiry=20261218
+
+============================================================
+Loading historical data for indicator warm-up...
+============================================================
+→ Fetching historical bars (1 D, 1 min)...
+✓ Loaded 925 historical bars
+  History spans 12-13 17:00 -> 12-14 08:24 CT (last bar 1 min old)
+
+Processing 925 historical bars...
+
+Indicators ready!
+  Bars loaded: 925
+  Last price: 7092.00
+  Trend: strong_bullish
+  RSI: 43.5
+  ATR: 2.16
+  MACD: 0.01 / Signal: 0.20
+  MA: 7090.56 / 7089.65 / 7087.36
+
+------------------------------------------------------------
+Account Value: $999,562.29
+Buying Power: $3,925,195.98
+Current Position (account-wide): 0 contracts
+------------------------------------------------------------
+
+============================================================
+Starting live 1-minute bar stream...
+Strategy is now ACTIVE (SCALP mode)
+============================================================
+
+→ Subscribed to 5-second real-time bars (aggregating to 1 min)
+
+[2026-12-14 08:24] O:7091.75 H:7092.00 L:7091.25 C:7091.25 V:155.0
+  📈 Trend: sideways (raw: strong_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7092.00 🔻 7089.00
+  📡 RSI: 42.6 | MACD: 0.11 | ATR: 2.11
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:24 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:25] O:7091.00 H:7092.25 L:7089.50 C:7090.25 V:691.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7092.00 🔻 7091.25
+  📡 RSI: 38.0 | MACD: 0.10 | ATR: 2.16
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:25 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:26] O:7090.25 H:7091.25 L:7089.00 C:7090.25 V:296.0
+  📈 Trend: strong_bullish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7092.25 🔻 7089.50
+  📡 RSI: 39.6 | MACD: 0.10 | ATR: 2.14
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:26 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:27] O:7090.25 H:7090.75 L:7086.25 C:7087.25 V:494.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7091.25 🔻 7089.00
+  📡 RSI: 33.9 | MACD: -0.14 | ATR: 2.30
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:27 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:28] O:7087.25 H:7089.00 L:7086.00 C:7086.25 V:465.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7090.75 🔻 7086.25
+  📡 RSI: 32.2 | MACD: -0.41 | ATR: 2.38
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:28 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:29] O:7086.25 H:7088.50 L:7086.25 C:7088.50 V:858.0
+  📈 Trend: moderate_bullish (raw: strong_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7089.00 🔻 7086.00
+  📡 RSI: 41.2 | MACD: -0.44 | ATR: 2.36
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:29 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:30] O:7088.50 H:7091.50 L:7080.50 C:7086.25 V:4518.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7088.50 🔻 7086.25
+  📡 RSI: 38.9 | MACD: -0.63 | ATR: 2.98
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:30 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:31] O:7086.25 H:7098.75 L:7083.75 C:7096.75 V:2530.0
+  📈 Trend: strong_bearish (raw: strong_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7091.50 🔻 7080.50
+  📡 RSI: 63.6 | MACD: 0.06 | ATR: 3.96
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:31 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:32] O:7097.00 H:7099.25 L:7090.25 C:7092.25 V:2451.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7098.75 🔻 7083.75
+  📡 RSI: 54.7 | MACD: 0.24 | ATR: 4.50
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:32 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:33] O:7092.75 H:7096.25 L:7090.00 C:7094.00 V:1506.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7099.25 🔻 7090.25
+  📡 RSI: 59.7 | MACD: 0.52 | ATR: 4.73
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:33 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:34] O:7094.50 H:7104.25 L:7094.00 C:7100.50 V:3054.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.090% | 🔺 7096.25 🔻 7090.00
+  📡 RSI: 65.6 | MACD: 1.25 | ATR: 5.32
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:34 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:35] O:7100.50 H:7110.00 L:7099.00 C:7109.50 V:3055.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.101% | 🔺 7104.25 🔻 7094.00
+  📡 RSI: 73.0 | MACD: 2.53 | ATR: 6.00
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:35 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:36] O:7109.75 H:7113.50 L:7107.00 C:7111.50 V:2199.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.105% | 🔺 7110.00 🔻 7099.00
+  📡 RSI: 73.7 | MACD: 3.66 | ATR: 6.25
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:36 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:37] O:7111.75 H:7112.25 L:7106.25 C:7109.75 V:1919.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.109% | 🔺 7113.50 🔻 7107.00
+  📡 RSI: 69.2 | MACD: 4.37 | ATR: 6.46
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:37 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:38] O:7109.75 H:7116.00 L:7109.75 C:7114.00 V:1635.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.116% | 🔺 7112.25 🔻 7106.25
+  📡 RSI: 72.9 | MACD: 5.21 | ATR: 6.86
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:38 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:39] O:7114.25 H:7122.50 L:7113.75 C:7118.00 V:1804.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.123% | 🔺 7116.00 🔻 7109.75
+  📡 RSI: 76.3 | MACD: 6.13 | ATR: 7.29
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:39 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:40] O:7118.25 H:7119.50 L:7111.50 C:7112.00 V:1768.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.130% | 🔺 7122.50 🔻 7113.75
+  📡 RSI: 68.5 | MACD: 6.30 | ATR: 7.70
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:40 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:41] O:7112.00 H:7118.25 L:7110.25 C:7117.00 V:1706.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.134% | 🔺 7119.50 🔻 7111.50
+  📡 RSI: 74.5 | MACD: 6.76 | ATR: 7.95
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:41 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:42] O:7117.25 H:7121.25 L:7116.75 C:7119.25 V:1531.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.136% | 🔺 7118.25 🔻 7110.25
+  📡 RSI: 76.6 | MACD: 7.23 | ATR: 8.05
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:42 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:43] O:7119.25 H:7121.25 L:7112.25 C:7113.25 V:1267.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.144% | 🔺 7121.25 🔻 7116.75
+  📡 RSI: 68.8 | MACD: 7.03 | ATR: 8.54
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:43 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:44] O:7113.00 H:7117.00 L:7109.00 C:7117.00 V:1252.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.140% | 🔺 7121.25 🔻 7112.25
+  📡 RSI: 72.9 | MACD: 7.09 | ATR: 8.32
+  📊 Filled: 0 | Pending: 0
+  🕐 Outside session (08:44 CT) — no entries
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:45] O:7116.75 H:7126.50 L:7116.75 C:7123.00 V:2239.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.134% | 🔺 7117.00 🔻 7109.00
+  📡 RSI: 70.9 | MACD: 7.54 | ATR: 7.95
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:46] O:7123.00 H:7124.25 L:7118.25 C:7124.00 V:1106.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.130% | 🔺 7126.50 🔻 7116.75
+  📡 RSI: 76.8 | MACD: 7.89 | ATR: 7.73
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:47] O:7123.75 H:7127.00 L:7121.50 C:7124.75 V:1294.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.129% | 🔺 7124.25 🔻 7118.25
+  📡 RSI: 76.4 | MACD: 8.13 | ATR: 7.68
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:48] O:7125.00 H:7129.50 L:7122.50 C:7125.00 V:1147.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.125% | 🔺 7127.00 🔻 7121.50
+  📡 RSI: 73.6 | MACD: 8.24 | ATR: 7.45
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:49] O:7125.25 H:7130.00 L:7123.50 C:7124.50 V:1663.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.120% | 🔺 7129.50 🔻 7122.50
+  📡 RSI: 67.2 | MACD: 8.20 | ATR: 7.12
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:50] O:7124.50 H:7127.00 L:7121.25 C:7126.25 V:1137.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.119% | 🔺 7130.00 🔻 7123.50
+  📡 RSI: 67.1 | MACD: 8.21 | ATR: 7.07
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:51] O:7126.25 H:7127.25 L:7121.25 C:7125.00 V:877.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.119% | 🔺 7127.00 🔻 7121.25
+  📡 RSI: 67.8 | MACD: 8.03 | ATR: 7.07
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:52] O:7125.00 H:7125.75 L:7119.50 C:7120.25 V:938.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.119% | 🔺 7127.25 🔻 7121.25
+  📡 RSI: 57.2 | MACD: 7.41 | ATR: 7.07
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:53] O:7120.25 H:7121.00 L:7115.75 C:7116.00 V:1221.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.115% | 🔺 7125.75 🔻 7119.50
+  📡 RSI: 47.7 | MACD: 6.51 | ATR: 6.82
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:54] O:7116.00 H:7116.75 L:7113.75 C:7116.25 V:1413.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.109% | 🔺 7121.00 🔻 7115.75
+  📡 RSI: 55.6 | MACD: 5.74 | ATR: 6.46
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:55] O:7116.25 H:7120.75 L:7115.25 C:7118.75 V:1234.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.106% | 🔺 7116.75 🔻 7113.75
+  📡 RSI: 52.5 | MACD: 5.28 | ATR: 6.29
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:56] O:7118.50 H:7118.75 L:7111.00 C:7112.50 V:1517.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.110% | 🔺 7120.75 🔻 7115.25
+  📡 RSI: 41.4 | MACD: 4.36 | ATR: 6.52
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:57] O:7112.25 H:7112.75 L:7108.50 C:7108.75 V:1350.0
+  📈 Trend: strong_bullish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.104% | 🔺 7118.75 🔻 7111.00
+  📡 RSI: 43.9 | MACD: 3.29 | ATR: 6.18
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:58] O:7108.75 H:7109.25 L:7101.75 C:7102.00 V:1984.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.104% | 🔺 7112.75 🔻 7108.50
+  📡 RSI: 31.2 | MACD: 1.87 | ATR: 6.14
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 08:59] O:7102.00 H:7109.25 L:7101.75 C:7106.50 V:1336.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.101% | 🔺 7109.25 🔻 7101.75
+  📡 RSI: 28.6 | MACD: 1.10 | ATR: 5.98
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:00] O:7106.25 H:7107.75 L:7103.25 C:7104.50 V:1689.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.099% | 🔺 7109.25 🔻 7101.75
+  📡 RSI: 25.3 | MACD: 0.32 | ATR: 5.88
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:01] O:7104.50 H:7109.00 L:7101.75 C:7108.75 V:1792.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.101% | 🔺 7107.75 🔻 7103.25
+  📡 RSI: 31.4 | MACD: 0.05 | ATR: 6.00
+  📊 Filled: 0 | Pending: 0
+  📤 Limit BUY 5 @ 7108.75 submitted (ID: 1417)
+  ⬆️ LONG ORDER @ 7108.75 | Size: 1.00 | SL: 7096.75 | TP: 7126.75 [HIGH VOL ATR:6.00→5cts]
+     Reason: Grid Long (moderate_bullish, RSI: 31.4)
+  🔬 SHADOW [long trending]: 🟥 ROBUST WOULD BLOCK (1 filter)
+       MACD=BLOCK (+0.05 vs +0.32, Δ-0.27) | 5m=PASS (1m=moderate_bullish, 5m=sideways)
+     ⏳ Order 1417 PENDING - awaiting fill confirmation
+  💰 Daily P&L: $+0.00
+  📋 Order 1417 status: Submitted
+
+[2026-12-14 09:02] O:7108.50 H:7115.00 L:7107.75 C:7114.75 V:1610.0
+  📈 Trend: moderate_bullish (raw: strong_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.101% | 🔺 7109.00 🔻 7101.75
+  📡 RSI: 39.5 | MACD: 0.32 | ATR: 6.02
+  📊 Filled: 0 | Pending: 1
+     ⏳ PENDING LONG @ 7108.75 (order 1417, 60s)
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:03] O:7114.75 H:7123.25 L:7114.50 C:7116.75 V:2356.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.104% | 🔺 7115.00 🔻 7107.75
+  📡 RSI: 42.3 | MACD: 0.68 | ATR: 6.18
+  📊 Filled: 0 | Pending: 1
+     ⏳ PENDING LONG @ 7108.75 (order 1417, 120s)
+  💰 Daily P&L: $+0.00
+  ⏰ Order 1417 timed out after 180s - cancelling remainder
+  📋 Order 1417 status: PendingCancel
+
+[2026-12-14 09:04] O:7116.50 H:7119.25 L:7115.75 C:7117.25 V:956.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.101% | 🔺 7123.25 🔻 7114.50
+  📡 RSI: 40.8 | MACD: 1.00 | ATR: 6.02
+  📊 Filled: 0 | Pending: 1
+     ⏳ PENDING LONG @ 7108.75 (order 1417, 180s)
+  💰 Daily P&L: $+0.00
+  📋 Order 1417 status: Cancelled
+  ❌ Order 1417 cancelled/expired with no fill - removing from pending
+
+[2026-12-14 09:05] O:7117.25 H:7120.25 L:7114.00 C:7118.50 V:926.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.102% | 🔺 7119.25 🔻 7115.75
+  📡 RSI: 43.4 | MACD: 1.33 | ATR: 6.04
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:06] O:7118.50 H:7119.00 L:7115.50 C:7117.50 V:990.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.098% | 🔺 7120.25 🔻 7114.00
+  📡 RSI: 47.0 | MACD: 1.50 | ATR: 5.84
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:07] O:7117.50 H:7120.25 L:7112.25 C:7112.50 V:1150.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.102% | 🔺 7119.00 🔻 7115.50
+  📡 RSI: 46.2 | MACD: 1.22 | ATR: 6.04
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:08] O:7112.50 H:7118.00 L:7112.25 C:7117.50 V:1033.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.105% | 🔺 7120.25 🔻 7112.25
+  📡 RSI: 51.2 | MACD: 1.38 | ATR: 6.23
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:09] O:7117.75 H:7118.00 L:7111.25 C:7113.00 V:995.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.107% | 🔺 7118.00 🔻 7112.25
+  📡 RSI: 44.5 | MACD: 1.13 | ATR: 6.32
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:10] O:7112.75 H:7119.00 L:7112.50 C:7117.50 V:1164.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.105% | 🔺 7118.00 🔻 7111.25
+  📡 RSI: 54.9 | MACD: 1.28 | ATR: 6.23
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:11] O:7117.75 H:7118.25 L:7115.00 C:7116.00 V:843.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.104% | 🔺 7119.00 🔻 7112.50
+  📡 RSI: 57.4 | MACD: 1.27 | ATR: 6.16
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:12] O:7115.75 H:7116.25 L:7112.00 C:7112.50 V:830.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.100% | 🔺 7118.25 🔻 7115.00
+  📡 RSI: 61.5 | MACD: 0.96 | ATR: 5.93
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:13] O:7112.50 H:7112.75 L:7107.50 C:7108.25 V:2133.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.097% | 🔺 7116.25 🔻 7112.00
+  📡 RSI: 51.9 | MACD: 0.37 | ATR: 5.77
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:14] O:7108.25 H:7109.75 L:7106.00 C:7108.50 V:1055.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.096% | 🔺 7112.75 🔻 7107.50
+  📡 RSI: 54.6 | MACD: -0.07 | ATR: 5.71
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:15] O:7108.50 H:7112.50 L:7104.25 C:7112.50 V:1365.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.098% | 🔺 7109.75 🔻 7106.00
+  📡 RSI: 54.3 | MACD: -0.10 | ATR: 5.79
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:16] O:7112.25 H:7117.00 L:7112.25 C:7116.25 V:1108.0
+  📈 Trend: moderate_bullish (raw: strong_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.095% | 🔺 7112.50 🔻 7104.25
+  📡 RSI: 51.8 | MACD: 0.18 | ATR: 5.61
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:17] O:7116.25 H:7117.75 L:7113.50 C:7116.50 V:903.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.089% | 🔺 7117.00 🔻 7112.25
+  📡 RSI: 49.7 | MACD: 0.41 | ATR: 5.29
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:18] O:7116.50 H:7117.00 L:7112.75 C:7114.00 V:745.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.090% | 🔺 7117.75 🔻 7113.50
+  📡 RSI: 46.1 | MACD: 0.39 | ATR: 5.34
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:19] O:7113.75 H:7117.50 L:7112.50 C:7115.75 V:699.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.089% | 🔺 7117.00 🔻 7112.75
+  📡 RSI: 46.7 | MACD: 0.51 | ATR: 5.25
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:20] O:7115.75 H:7117.75 L:7113.25 C:7116.75 V:671.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.090% | 🔺 7117.50 🔻 7112.50
+  📡 RSI: 49.1 | MACD: 0.68 | ATR: 5.32
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:21] O:7116.75 H:7119.75 L:7115.00 C:7118.75 V:887.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.086% | 🔺 7117.75 🔻 7113.25
+  📡 RSI: 58.1 | MACD: 0.96 | ATR: 5.09
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:22] O:7118.75 H:7121.25 L:7116.25 C:7116.75 V:1203.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.085% | 🔺 7119.75 🔻 7115.00
+  📡 RSI: 49.0 | MACD: 1.01 | ATR: 5.04
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:23] O:7116.50 H:7119.00 L:7115.50 C:7119.00 V:753.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.081% | 🔺 7121.25 🔻 7116.25
+  📡 RSI: 59.0 | MACD: 1.22 | ATR: 4.80
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:24] O:7118.75 H:7120.00 L:7116.25 C:7118.00 V:600.0
+  📈 Trend: strong_bullish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7119.00 🔻 7115.50
+  📡 RSI: 50.8 | MACD: 1.29 | ATR: 4.61
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:25] O:7117.75 H:7120.50 L:7116.50 C:7117.50 V:1067.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7120.00 🔻 7116.25
+  📡 RSI: 52.6 | MACD: 1.29 | ATR: 4.66
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:26] O:7117.25 H:7117.25 L:7110.25 C:7112.75 V:1720.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.082% | 🔺 7120.50 🔻 7116.50
+  📡 RSI: 50.4 | MACD: 0.90 | ATR: 4.88
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:27] O:7112.50 H:7115.00 L:7111.00 C:7114.00 V:1058.0
+  📈 Trend: moderate_bullish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.081% | 🔺 7117.25 🔻 7110.25
+  📡 RSI: 60.6 | MACD: 0.68 | ATR: 4.79
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:28] O:7113.75 H:7118.00 L:7113.75 C:7118.00 V:1182.0
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.081% | 🔺 7115.00 🔻 7111.00
+  📡 RSI: 65.3 | MACD: 0.82 | ATR: 4.82
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 76% | RSI: 65.3
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:29] O:7118.00 H:7118.25 L:7113.25 C:7115.00 V:789.0
+  📈 Trend: moderate_bullish (raw: moderate_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7118.00 🔻 7113.75
+  📡 RSI: 54.2 | MACD: 0.68 | ATR: 4.59
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 70% | RSI: 54.2
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:30] O:7114.75 H:7118.50 L:7114.00 C:7115.50 V:943.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7118.25 🔻 7113.25
+  📡 RSI: 48.6 | MACD: 0.60 | ATR: 4.57
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 71% | RSI: 48.6
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:31] O:7115.25 H:7118.25 L:7112.50 C:7113.00 V:675.0
+  📈 Trend: moderate_bearish (raw: moderate_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7118.50 🔻 7114.00
+  📡 RSI: 44.0 | MACD: 0.33 | ATR: 4.68
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 66% | RSI: 44.0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:32] O:7113.25 H:7116.00 L:7112.50 C:7113.25 V:760.0
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7118.25 🔻 7112.50
+  📡 RSI: 48.6 | MACD: 0.14 | ATR: 4.62
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 66% | RSI: 48.6
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:33] O:7113.25 H:7114.00 L:7107.00 C:7108.50 V:1035.0
+  📈 Trend: moderate_bullish (raw: strong_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7116.00 🔻 7112.50
+  📡 RSI: 37.8 | MACD: -0.39 | ATR: 4.77
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 57% | RSI: 37.8
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:34] O:7108.00 H:7110.75 L:7107.75 C:7109.25 V:640.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7114.00 🔻 7107.00
+  📡 RSI: 37.3 | MACD: -0.74 | ATR: 4.66
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 58% | RSI: 37.3
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:35] O:7109.00 H:7112.50 L:7108.50 C:7110.75 V:587.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7110.75 🔻 7107.75
+  📡 RSI: 36.2 | MACD: -0.89 | ATR: 4.61
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 61% | RSI: 36.2
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:36] O:7110.75 H:7111.25 L:7108.00 C:7110.25 V:617.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7112.50 🔻 7108.50
+  📡 RSI: 38.2 | MACD: -1.03 | ATR: 4.48
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 60% | RSI: 38.2
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:37] O:7110.25 H:7111.00 L:7105.50 C:7106.25 V:1118.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7111.25 🔻 7108.00
+  📡 RSI: 28.2 | MACD: -1.46 | ATR: 4.62
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 52% | RSI: 28.2
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:38] O:7106.50 H:7107.00 L:7103.75 C:7105.00 V:1503.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7111.00 🔻 7105.50
+  📡 RSI: 28.0 | MACD: -1.87 | ATR: 4.59
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 49% | RSI: 28.0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:39] O:7104.75 H:7107.25 L:7104.50 C:7106.75 V:623.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7107.00 🔻 7103.75
+  📡 RSI: 32.5 | MACD: -2.03 | ATR: 4.50
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 53% | RSI: 32.5
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:40] O:7106.75 H:7108.75 L:7103.25 C:7104.75 V:1121.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7107.25 🔻 7104.50
+  📡 RSI: 35.7 | MACD: -2.30 | ATR: 4.38
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 49% | RSI: 35.7
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:41] O:7104.75 H:7106.25 L:7102.25 C:7106.25 V:731.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7108.75 🔻 7103.25
+  📡 RSI: 36.3 | MACD: -2.36 | ATR: 4.38
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 52% | RSI: 36.3
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:42] O:7106.25 H:7106.50 L:7103.50 C:7103.75 V:801.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7106.25 🔻 7102.25
+  📡 RSI: 23.4 | MACD: -2.58 | ATR: 4.29
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 47% | RSI: 23.4
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:43] O:7103.75 H:7109.75 L:7103.50 C:7109.25 V:591.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7106.50 🔻 7103.50
+  📡 RSI: 40.2 | MACD: -2.28 | ATR: 4.38
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 58% | RSI: 40.2
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:44] O:7109.50 H:7111.25 L:7107.75 C:7108.00 V:813.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7109.75 🔻 7103.50
+  📡 RSI: 37.5 | MACD: -2.12 | ATR: 4.30
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 56% | RSI: 37.5
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:45] O:7107.75 H:7110.25 L:7104.25 C:7105.50 V:847.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7111.25 🔻 7107.75
+  📡 RSI: 37.5 | MACD: -2.18 | ATR: 4.32
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 51% | RSI: 37.5
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:46] O:7105.50 H:7106.50 L:7102.50 C:7105.00 V:688.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7110.25 🔻 7104.25
+  📡 RSI: 36.4 | MACD: -2.23 | ATR: 4.36
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 49% | RSI: 36.4
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:47] O:7105.00 H:7106.50 L:7103.25 C:7105.75 V:512.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7106.50 🔻 7102.50
+  📡 RSI: 44.8 | MACD: -2.19 | ATR: 4.09
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:48] O:7106.00 H:7106.00 L:7100.25 C:7102.75 V:1049.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7106.50 🔻 7103.25
+  📡 RSI: 38.6 | MACD: -2.37 | ATR: 4.29
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:49] O:7102.75 H:7104.25 L:7097.25 C:7098.00 V:925.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7106.00 🔻 7100.25
+  📡 RSI: 29.9 | MACD: -2.87 | ATR: 4.50
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:50] O:7097.75 H:7100.25 L:7091.50 C:7096.50 V:1975.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.083% | 🔺 7104.25 🔻 7097.25
+  📡 RSI: 29.0 | MACD: -3.34 | ATR: 4.89
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:51] O:7096.75 H:7100.00 L:7093.50 C:7093.50 V:1353.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.084% | 🔺 7100.25 🔻 7091.50
+  📡 RSI: 29.9 | MACD: -3.91 | ATR: 4.96
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:52] O:7093.75 H:7097.00 L:7092.50 C:7093.00 V:1132.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.085% | 🔺 7100.00 🔻 7093.50
+  📡 RSI: 30.6 | MACD: -4.36 | ATR: 5.05
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:53] O:7093.00 H:7096.25 L:7091.75 C:7093.50 V:986.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.088% | 🔺 7097.00 🔻 7092.50
+  📡 RSI: 27.7 | MACD: -4.61 | ATR: 5.18
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:54] O:7093.50 H:7095.25 L:7092.00 C:7094.25 V:670.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.085% | 🔺 7096.25 🔻 7091.75
+  📡 RSI: 31.6 | MACD: -4.70 | ATR: 5.02
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:55] O:7094.50 H:7096.75 L:7093.00 C:7093.25 V:910.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.085% | 🔺 7095.25 🔻 7092.00
+  📡 RSI: 26.8 | MACD: -4.80 | ATR: 5.00
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:56] O:7093.00 H:7093.25 L:7090.00 C:7092.00 V:1383.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.085% | 🔺 7096.75 🔻 7093.00
+  📡 RSI: 28.0 | MACD: -4.92 | ATR: 5.02
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:57] O:7092.00 H:7097.00 L:7091.50 C:7096.50 V:1059.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.084% | 🔺 7093.25 🔻 7090.00
+  📡 RSI: 25.2 | MACD: -4.60 | ATR: 4.96
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:58] O:7096.75 H:7098.00 L:7094.50 C:7096.75 V:1053.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.084% | 🔺 7097.00 🔻 7091.50
+  📡 RSI: 27.3 | MACD: -4.28 | ATR: 4.96
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 09:59] O:7096.75 H:7096.75 L:7093.50 C:7095.75 V:936.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.081% | 🔺 7098.00 🔻 7094.50
+  📡 RSI: 29.0 | MACD: -4.06 | ATR: 4.77
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:00] O:7095.75 H:7097.25 L:7089.00 C:7089.25 V:1389.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.086% | 🔺 7096.75 🔻 7093.50
+  📡 RSI: 23.1 | MACD: -4.35 | ATR: 5.07
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:01] O:7089.00 H:7093.25 L:7089.00 C:7090.75 V:805.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.087% | 🔺 7097.25 🔻 7089.00
+  📡 RSI: 25.0 | MACD: -4.42 | ATR: 5.14
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:02] O:7090.25 H:7092.00 L:7088.25 C:7089.75 V:1303.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.085% | 🔺 7093.25 🔻 7089.00
+  📡 RSI: 26.8 | MACD: -4.50 | ATR: 5.00
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:03] O:7089.75 H:7094.25 L:7089.50 C:7094.00 V:1292.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.082% | 🔺 7092.00 🔻 7088.25
+  📡 RSI: 42.7 | MACD: -4.17 | ATR: 4.84
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:04] O:7094.00 H:7098.00 L:7094.00 C:7098.00 V:1327.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7094.25 🔻 7089.50
+  📡 RSI: 52.5 | MACD: -3.55 | ATR: 4.50
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:05] O:7098.00 H:7099.75 L:7097.25 C:7098.25 V:805.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7098.00 🔻 7094.00
+  📡 RSI: 58.7 | MACD: -3.00 | ATR: 4.21
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:06] O:7098.00 H:7100.25 L:7095.50 C:7099.00 V:903.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7099.75 🔻 7097.25
+  📡 RSI: 60.9 | MACD: -2.47 | ATR: 4.23
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:07] O:7099.00 H:7101.75 L:7096.75 C:7097.50 V:1175.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7100.25 🔻 7095.50
+  📡 RSI: 57.0 | MACD: -2.15 | ATR: 4.27
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:08] O:7097.50 H:7098.75 L:7096.00 C:7096.25 V:751.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7101.75 🔻 7096.75
+  📡 RSI: 53.4 | MACD: -1.98 | ATR: 4.23
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:09] O:7096.00 H:7097.25 L:7095.00 C:7095.75 V:526.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7098.75 🔻 7096.00
+  📡 RSI: 54.4 | MACD: -1.86 | ATR: 4.12
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:10] O:7095.75 H:7098.75 L:7094.75 C:7097.25 V:757.0
+  📈 Trend: moderate_bearish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7097.25 🔻 7095.00
+  📡 RSI: 59.1 | MACD: -1.63 | ATR: 4.18
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:11] O:7097.50 H:7097.50 L:7094.25 C:7095.25 V:539.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7098.75 🔻 7094.75
+  📡 RSI: 47.6 | MACD: -1.58 | ATR: 4.02
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:12] O:7095.50 H:7098.00 L:7093.75 C:7097.75 V:675.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7097.50 🔻 7094.25
+  📡 RSI: 51.8 | MACD: -1.33 | ATR: 4.07
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:13] O:7097.50 H:7098.50 L:7094.50 C:7096.75 V:510.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7098.00 🔻 7093.75
+  📡 RSI: 51.8 | MACD: -1.20 | ATR: 4.12
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:14] O:7096.50 H:7100.25 L:7095.75 C:7099.00 V:1019.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7098.50 🔻 7094.50
+  📡 RSI: 70.1 | MACD: -0.90 | ATR: 3.86
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:15] O:7099.00 H:7100.25 L:7097.25 C:7100.00 V:979.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7100.25 🔻 7095.75
+  📡 RSI: 69.5 | MACD: -0.58 | ATR: 3.77
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:16] O:7100.00 H:7101.75 L:7099.25 C:7100.00 V:1026.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7100.25 🔻 7097.25
+  📡 RSI: 72.5 | MACD: -0.32 | ATR: 3.68
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:17] O:7099.75 H:7102.25 L:7099.00 C:7102.00 V:521.0
+  📈 Trend: moderate_bullish (raw: strong_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7101.75 🔻 7099.25
+  📡 RSI: 69.5 | MACD: 0.04 | ATR: 3.57
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 43% | RSI: 69.5
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:18] O:7101.75 H:7104.75 L:7101.25 C:7104.00 V:1037.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7102.25 🔻 7099.00
+  📡 RSI: 66.2 | MACD: 0.49 | ATR: 3.54
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 47% | RSI: 66.2
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:19] O:7104.00 H:7104.25 L:7101.00 C:7102.50 V:741.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7104.75 🔻 7101.25
+  📡 RSI: 60.8 | MACD: 0.71 | ATR: 3.59
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:20] O:7102.25 H:7103.50 L:7100.75 C:7102.25 V:631.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7104.25 🔻 7101.00
+  📡 RSI: 58.4 | MACD: 0.86 | ATR: 3.45
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:21] O:7101.75 H:7103.50 L:7100.00 C:7103.00 V:638.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7103.50 🔻 7100.75
+  📡 RSI: 64.9 | MACD: 1.03 | ATR: 3.34
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:22] O:7103.00 H:7103.00 L:7099.25 C:7099.75 V:597.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7103.50 🔻 7100.00
+  📡 RSI: 58.5 | MACD: 0.89 | ATR: 3.41
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:23] O:7099.50 H:7099.75 L:7096.50 C:7097.75 V:769.0
+  📈 Trend: strong_bullish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7103.00 🔻 7099.25
+  📡 RSI: 54.5 | MACD: 0.61 | ATR: 3.48
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:24] O:7097.75 H:7098.25 L:7093.00 C:7094.25 V:884.0
+  📈 Trend: strong_bullish (raw: moderate_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7099.75 🔻 7096.50
+  📡 RSI: 43.8 | MACD: 0.10 | ATR: 3.57
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 28% | RSI: 43.8
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:25] O:7094.25 H:7097.00 L:7090.50 C:7090.75 V:1479.0
+  📈 Trend: strong_bullish (raw: strong_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7098.25 🔻 7093.00
+  📡 RSI: 41.2 | MACD: -0.58 | ATR: 3.80
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 21% | RSI: 41.2
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:26] O:7090.50 H:7091.25 L:7087.75 C:7089.25 V:1528.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7097.00 🔻 7090.50
+  📡 RSI: 32.7 | MACD: -1.22 | ATR: 3.75
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 18% | RSI: 32.7
+  📤 Limit BUY 10 @ 7089.25 submitted (ID: 1418)
+  📋 Order 1418 status: Submitted
+  ⬆️ LONG ORDER @ 7089.25 | Size: 1.00 | SL: 7081.75 | TP: 7100.50 [10cts]
+     Reason: Grid Long (sideways, RSI: 32.7)
+  🔬 SHADOW [long ranging]: 🟥 ROBUST WOULD BLOCK (1 filter)
+       MACD=BLOCK (-1.22 vs -0.58, Δ-0.64) | 5m=N/A (ranging)
+     ⏳ Order 1418 PENDING - awaiting fill confirmation
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:27] O:7089.25 H:7094.25 L:7089.25 C:7093.50 V:1233.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7091.25 🔻 7087.75
+  📡 RSI: 44.1 | MACD: -1.37 | ATR: 3.82
+  📊 Filled: 0 | Pending: 1
+     ⏳ PENDING LONG @ 7089.25 (order 1418, 60s)
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:28] O:7093.25 H:7093.75 L:7091.25 C:7092.25 V:919.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7094.25 🔻 7089.25
+  📡 RSI: 37.4 | MACD: -1.57 | ATR: 3.68
+  📊 Filled: 0 | Pending: 1
+     ⏳ PENDING LONG @ 7089.25 (order 1418, 120s)
+  💰 Daily P&L: $+0.00
+  ✅ Fill: BOT 1.0 @ 7089.25
+  📋 Order 1418 status: Submitted
+  ✅ Fill: BOT 9.0 @ 7089.25
+  📋 Order 1418 status: Filled
+  📤 Stop-Market SELL 10 @ 7081.25 submitted (ID: 1419) [OCA:exit_1418_1797265805]
+  📋 Order 1419 status: PreSubmitted
+  📤 Limit SELL 10 @ 7100.50 submitted (ID: 1420) [OCA:exit_1418_1797265805]
+  📋 Order 1420 status: PreSubmitted
+  ✅ FILL CONFIRMED: LONG @ 7089.25 (order 1418)
+     📊 Bracket placed: SL #1419 @ 7081.25 | TP #1420 @ 7100.50
+     Trail: off (ATR 3.75 < 4.5) — riding bracket to TP/SL
+
+[2026-12-14 10:29] O:7092.00 H:7092.25 L:7087.25 C:7087.75 V:1181.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7093.75 🔻 7091.25
+  📡 RSI: 29.8 | MACD: -2.07 | ATR: 3.82
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7089.25 | SL: 7081.25 | TP: 7100.50 | P&L: $-750.00
+  💰 Daily P&L: $+0.00
+  📋 Order 1420 status: Submitted
+
+[2026-12-14 10:30] O:7087.75 H:7090.00 L:7086.25 C:7088.50 V:1325.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7092.25 🔻 7087.25
+  📡 RSI: 31.5 | MACD: -2.38 | ATR: 3.91
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7089.25 | SL: 7081.25 | TP: 7100.50 | P&L: $-375.00
+  💰 Daily P&L: $+0.00
+
+[2026-12-14 10:31] O:7088.50 H:7089.00 L:7084.75 C:7085.50 V:1034.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7090.00 🔻 7086.25
+  📡 RSI: 24.2 | MACD: -2.83 | ATR: 3.98
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7089.25 | SL: 7081.25 | TP: 7100.50 | P&L: $-1,875.00
+  💰 Daily P&L: $+0.00
+  📋 Order 1420 status: PreSubmitted
+  📋 Order 1420 status: PendingCancel
+  ✅ Fill: SLD 10.0 @ 7081.0
+  📋 Order 1419 status: Filled
+  📋 Order 1420 status: Cancelled
+
+[2026-12-14 10:32] O:7085.25 H:7086.25 L:7079.50 C:7081.00 V:1804.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7089.00 🔻 7084.75
+  📡 RSI: 16.7 | MACD: -3.52 | ATR: 4.21
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7089.25 | SL: 7081.25 | TP: 7100.50 | P&L: $-4,125.00
+2026-12-14 11:33:05 | ERROR    | Error 10147, reqId 1420: OrderId 1420 that needs to be cancelled is not found.
+  ❌ EXIT LONG @ 7081.00 | Stop Loss
+     P&L: -8.25 pts ($-4,125.00) | Daily: $-4,125.00
+  ⏸️ Cooldown: 2 bar(s) remaining after exit
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:33] O:7080.75 H:7081.50 L:7075.75 C:7076.75 V:2247.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7086.25 🔻 7079.50
+  📡 RSI: 15.4 | MACD: -4.35 | ATR: 4.39
+  📊 Filled: 0 | Pending: 0
+  ⏸️ Cooldown: 1 bar(s) remaining after exit
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:34] O:7076.75 H:7076.75 L:7072.50 C:7074.50 V:2629.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7081.50 🔻 7075.75
+  📡 RSI: 14.6 | MACD: -5.13 | ATR: 4.50
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 3% | RSI: 14.6
+  👻 SHADOW WOULD BLOCK LONG: rangeextreme 3%
+  📤 Limit BUY 5 @ 7074.50 submitted (ID: 1421)
+  📋 Order 1421 status: PreSubmitted
+  ✅ Fill: BOT 1.0 @ 7073.25
+  📋 Order 1421 status: PreSubmitted
+  📋 Order 1421 status: Submitted
+  ✅ Fill: BOT 4.0 @ 7074.5
+  📋 Order 1421 status: Filled
+  ⬆️ LONG ORDER @ 7074.50 | Size: 1.00 | SL: 7065.50 | TP: 7088.00 [HIGH VOL ATR:4.50→5cts]
+     Reason: Grid Long (sideways, RSI: 14.6)
+  🔬 SHADOW [long ranging]: 🟥 ROBUST WOULD BLOCK (1 filter)
+       MACD=BLOCK (-5.13 vs -4.35, Δ-0.78) | 5m=N/A (ranging)
+     ⏳ Order 1421 PENDING - awaiting fill confirmation
+  💰 Daily P&L: $-4,125.00
+  📤 Stop-Market SELL 5 @ 7065.25 submitted (ID: 1422) [OCA:exit_1421_1797266165]
+  📋 Order 1422 status: PreSubmitted
+  📤 Limit SELL 5 @ 7087.75 submitted (ID: 1423) [OCA:exit_1421_1797266165]
+  📋 Order 1423 status: PreSubmitted
+  ✅ FILL CONFIRMED: LONG @ 7074.25 (order 1421)
+     📊 Bracket placed: SL #1422 @ 7065.25 | TP #1423 @ 7087.75
+     Trail: off (ATR 4.50 < 4.5) — riding bracket to TP/SL
+
+[2026-12-14 10:35] O:7074.75 H:7075.25 L:7071.50 C:7074.50 V:2407.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7076.75 🔻 7072.50
+  📡 RSI: 13.0 | MACD: -5.69 | ATR: 4.52
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $+62.50
+  💰 Daily P&L: $-4,125.00
+  📋 Order 1423 status: Submitted
+
+[2026-12-14 10:36] O:7074.50 H:7076.00 L:7071.75 C:7073.75 V:1576.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7075.25 🔻 7071.50
+  📡 RSI: 13.9 | MACD: -6.12 | ATR: 4.55
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $-125.00
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:37] O:7073.50 H:7078.75 L:7072.75 C:7078.25 V:1418.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.081% | 🔺 7076.00 🔻 7071.75
+  📡 RSI: 24.7 | MACD: -6.02 | ATR: 4.75
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $+1,000.00
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:38] O:7078.25 H:7078.25 L:7074.50 C:7077.25 V:1799.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7078.75 🔻 7072.75
+  📡 RSI: 26.4 | MACD: -5.96 | ATR: 4.64
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $+750.00
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:39] O:7077.25 H:7080.75 L:7077.00 C:7080.25 V:1455.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7078.25 🔻 7074.50
+  📡 RSI: 35.2 | MACD: -5.61 | ATR: 4.45
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $+1,500.00
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:40] O:7080.00 H:7080.75 L:7077.50 C:7080.00 V:749.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7080.75 🔻 7077.00
+  📡 RSI: 36.5 | MACD: -5.29 | ATR: 4.43
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $+1,437.50
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:41] O:7080.25 H:7081.25 L:7076.00 C:7076.75 V:1028.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7080.75 🔻 7077.50
+  📡 RSI: 24.8 | MACD: -5.23 | ATR: 4.45
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $+625.00
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:42] O:7076.75 H:7077.25 L:7071.00 C:7071.00 V:1155.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7081.25 🔻 7076.00
+  📡 RSI: 21.9 | MACD: -5.59 | ATR: 4.71
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $-812.50
+  💰 Daily P&L: $-4,125.00
+
+[2026-12-14 10:43] O:7071.00 H:7074.25 L:7066.25 C:7069.00 V:3452.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.084% | 🔺 7077.25 🔻 7071.00
+  📡 RSI: 23.4 | MACD: -5.97 | ATR: 4.93
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $-1,312.50
+  💰 Daily P&L: $-4,125.00
+  📋 Order 1423 status: PreSubmitted
+  📋 Order 1423 status: PendingCancel
+  ✅ Fill: SLD 5.0 @ 7065.25
+  📋 Order 1422 status: Filled
+  📋 Order 1423 status: Cancelled
+
+[2026-12-14 10:44] O:7069.00 H:7069.00 L:7065.25 C:7068.75 V:1298.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.084% | 🔺 7074.25 🔻 7066.25
+  📡 RSI: 21.6 | MACD: -6.21 | ATR: 4.93
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7074.25 | SL: 7065.25 | TP: 7087.75 | P&L: $-1,375.00
+2026-12-14 11:45:05 | ERROR    | Error 10147, reqId 1423: OrderId 1423 that needs to be cancelled is not found.
+  ❌ EXIT LONG @ 7065.25 | Stop Loss
+     P&L: -9.00 pts ($-2,250.00) | Daily: $-6,375.00
+  ⏸️ Cooldown: 2 bar(s) remaining after exit
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:45] O:7068.75 H:7068.75 L:7064.00 C:7064.25 V:1496.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.084% | 🔺 7069.00 🔻 7065.25
+  📡 RSI: 20.7 | MACD: -6.69 | ATR: 4.96
+  📊 Filled: 0 | Pending: 0
+  ⏸️ Cooldown: 1 bar(s) remaining after exit
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:46] O:7064.00 H:7064.25 L:7055.00 C:7056.50 V:2451.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.087% | 🔺 7068.75 🔻 7064.00
+  📡 RSI: 19.0 | MACD: -7.61 | ATR: 5.14
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:47] O:7056.25 H:7058.75 L:7050.25 C:7050.25 V:2255.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.091% | 🔺 7064.25 🔻 7055.00
+  📡 RSI: 18.1 | MACD: -8.74 | ATR: 5.34
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:48] O:7050.25 H:7052.75 L:7045.50 C:7047.50 V:2685.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.095% | 🔺 7058.75 🔻 7050.25
+  📡 RSI: 17.9 | MACD: -9.75 | ATR: 5.55
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:49] O:7047.50 H:7048.75 L:7043.00 C:7044.50 V:1978.0
+  🚩 TREND DAY DOWN flagged | -44.00 from open 7088.50 | clean 0.51
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.097% | 🔺 7052.75 🔻 7045.50
+  📡 RSI: 16.7 | MACD: -10.67 | ATR: 5.70
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:50] O:7044.25 H:7048.25 L:7041.00 C:7044.00 V:1937.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.101% | 🔺 7048.75 🔻 7043.00
+  📡 RSI: 16.8 | MACD: -11.30 | ATR: 5.91
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:51] O:7044.00 H:7046.50 L:7040.00 C:7043.25 V:1853.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.101% | 🔺 7048.25 🔻 7041.00
+  📡 RSI: 7.3 | MACD: -11.73 | ATR: 5.95
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:52] O:7043.00 H:7047.00 L:7037.25 C:7038.75 V:1905.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.109% | 🔺 7046.50 🔻 7040.00
+  📡 RSI: 6.7 | MACD: -12.30 | ATR: 6.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:53] O:7038.75 H:7042.75 L:7038.00 C:7040.50 V:1321.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.110% | 🔺 7047.00 🔻 7037.25
+  📡 RSI: 4.0 | MACD: -12.46 | ATR: 6.45
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:54] O:7040.50 H:7049.00 L:7037.25 C:7047.00 V:2152.0
+  🏳️ Trend-day flag cleared | -41.50 from open | clean 0.45
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.120% | 🔺 7042.75 🔻 7038.00
+  📡 RSI: 16.7 | MACD: -11.92 | ATR: 7.05
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:55] O:7047.00 H:7047.50 L:7043.25 C:7046.00 V:1182.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.119% | 🔺 7049.00 🔻 7037.25
+  📡 RSI: 17.5 | MACD: -11.45 | ATR: 6.98
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:56] O:7046.00 H:7047.00 L:7042.00 C:7044.50 V:1107.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.117% | 🔺 7047.50 🔻 7043.25
+  📡 RSI: 19.2 | MACD: -11.06 | ATR: 6.89
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:57] O:7044.75 H:7047.25 L:7044.50 C:7046.75 V:635.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.111% | 🔺 7047.00 🔻 7042.00
+  📡 RSI: 24.3 | MACD: -10.46 | ATR: 6.52
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:58] O:7046.00 H:7051.25 L:7045.50 C:7049.25 V:1089.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.113% | 🔺 7047.25 🔻 7044.50
+  📡 RSI: 28.6 | MACD: -9.66 | ATR: 6.66
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 10:59] O:7049.25 H:7050.25 L:7046.50 C:7047.50 V:814.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.112% | 🔺 7051.25 🔻 7045.50
+  📡 RSI: 30.4 | MACD: -9.07 | ATR: 6.59
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:00] O:7047.50 H:7055.00 L:7045.50 C:7054.25 V:2269.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.112% | 🔺 7050.25 🔻 7046.50
+  📡 RSI: 47.3 | MACD: -7.97 | ATR: 6.61
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:01] O:7054.25 H:7056.00 L:7052.75 C:7055.25 V:1055.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.106% | 🔺 7055.00 🔻 7045.50
+  📡 RSI: 56.8 | MACD: -6.93 | ATR: 6.23
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:02] O:7054.75 H:7055.75 L:7050.75 C:7053.25 V:801.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.103% | 🔺 7056.00 🔻 7052.75
+  📡 RSI: 58.0 | MACD: -6.20 | ATR: 6.07
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:03] O:7053.50 H:7055.50 L:7051.75 C:7053.25 V:568.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.101% | 🔺 7055.75 🔻 7050.75
+  📡 RSI: 63.4 | MACD: -5.55 | ATR: 5.93
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:04] O:7053.50 H:7054.00 L:7051.00 C:7051.50 V:1033.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.096% | 🔺 7055.50 🔻 7051.75
+  📡 RSI: 61.0 | MACD: -5.13 | ATR: 5.62
+  📊 Filled: 0 | Pending: 0
+  📤 Limit SELL 5 @ 7051.50 submitted (ID: 1424)
+  📋 Order 1424 status: Submitted
+  ⬇️ SHORT ORDER @ 7051.50 | Size: 1.00 | SL: 7062.75 | TP: 7034.50 [HIGH VOL ATR:5.62→5cts]
+     Reason: Grid Short (strong_bearish, RSI: 61.0)
+  🔬 SHADOW [short trending]: 🟥 ROBUST WOULD BLOCK (1 filter)
+       MACD=BLOCK (-5.13 vs -5.55, Δ+0.43) | 5m=PASS (1m=strong_bearish, 5m=sideways)
+     ⏳ Order 1424 PENDING - awaiting fill confirmation
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:05] O:7051.50 H:7052.00 L:7046.00 C:7048.50 V:1201.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.095% | 🔺 7054.00 🔻 7051.00
+  📡 RSI: 57.2 | MACD: -4.97 | ATR: 5.59
+  📊 Filled: 0 | Pending: 1
+     ⏳ PENDING SHORT @ 7051.50 (order 1424, 60s)
+  💰 Daily P&L: $-6,375.00
+  ✅ Fill: SLD 2.0 @ 7051.5
+  📋 Order 1424 status: Submitted
+  ✅ Fill: SLD 1.0 @ 7051.5
+  📋 Order 1424 status: Submitted
+  ✅ Fill: SLD 1.0 @ 7051.5
+  📋 Order 1424 status: Submitted
+  ✅ Fill: SLD 1.0 @ 7051.5
+  📋 Order 1424 status: Filled
+  📤 Stop-Market BUY 5 @ 7062.75 submitted (ID: 1425) [OCA:exit_1424_1797268025]
+  📋 Order 1425 status: PreSubmitted
+  📤 Limit BUY 5 @ 7034.50 submitted (ID: 1426) [OCA:exit_1424_1797268025]
+  📋 Order 1426 status: PreSubmitted
+  ✅ FILL CONFIRMED: SHORT @ 7051.50 (order 1424)
+     📊 Bracket placed: SL #1425 @ 7062.75 | TP #1426 @ 7034.50
+     Trail: off (ATR 5.62 < 4.5) — riding bracket to TP/SL
+
+[2026-12-14 11:06] O:7048.50 H:7053.75 L:7047.50 C:7051.00 V:1182.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.091% | 🔺 7052.00 🔻 7046.00
+  📡 RSI: 67.9 | MACD: -4.59 | ATR: 5.34
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+125.00
+  💰 Daily P&L: $-6,375.00
+  📋 Order 1426 status: Submitted
+
+[2026-12-14 11:07] O:7051.25 H:7053.50 L:7049.50 C:7053.50 V:518.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.090% | 🔺 7053.75 🔻 7047.50
+  📡 RSI: 68.6 | MACD: -4.05 | ATR: 5.29
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $-500.00
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:08] O:7053.50 H:7054.00 L:7049.50 C:7050.00 V:666.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.081% | 🔺 7053.50 🔻 7049.50
+  📡 RSI: 54.7 | MACD: -3.85 | ATR: 4.77
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+375.00
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:09] O:7050.25 H:7050.50 L:7043.00 C:7043.25 V:824.0
+  📈 Trend: moderate_bearish (raw: strong_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.085% | 🔺 7054.00 🔻 7049.50
+  📡 RSI: 46.4 | MACD: -4.19 | ATR: 5.00
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+2,062.50
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:10] O:7043.25 H:7044.25 L:7040.00 C:7040.25 V:1182.0
+  🚩 TREND DAY DOWN flagged | -48.25 from open 7088.50 | clean 0.52
+  👻 RIDE SIGNAL SHORT @ 7040.25 | ATR 4.95 | shadow only (signal #1 today)
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.084% | 🔺 7050.50 🔻 7043.00
+  📡 RSI: 44.6 | MACD: -4.65 | ATR: 4.95
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+2,812.50
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:11] O:7040.25 H:7044.00 L:7040.00 C:7043.75 V:1002.0
+  🏳️ Trend-day flag cleared | -44.75 from open | clean 0.48
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.086% | 🔺 7044.25 🔻 7040.00
+  📡 RSI: 46.3 | MACD: -4.68 | ATR: 5.04
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+1,937.50
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:12] O:7043.75 H:7046.50 L:7043.00 C:7044.50 V:708.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.083% | 🔺 7044.00 🔻 7040.00
+  📡 RSI: 43.9 | MACD: -4.59 | ATR: 4.88
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+1,750.00
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:13] O:7044.50 H:7046.00 L:7041.75 C:7043.75 V:437.0
+  📈 Trend: moderate_bearish (raw: strong_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.084% | 🔺 7046.50 🔻 7043.00
+  📡 RSI: 45.0 | MACD: -4.52 | ATR: 4.91
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+1,937.50
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:14] O:7044.00 H:7044.50 L:7040.25 C:7040.25 V:676.0
+  🚩 TREND DAY DOWN flagged | -48.25 from open 7088.50 | clean 0.52
+  👻 RIDE SIGNAL SHORT @ 7040.25 | ATR 4.54 | shadow only (signal #2 today)
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7046.00 🔻 7041.75
+  📡 RSI: 29.7 | MACD: -4.70 | ATR: 4.54
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+2,812.50
+  💰 Daily P&L: $-6,375.00
+
+[2026-12-14 11:15] O:7040.50 H:7043.75 L:7037.25 C:7037.25 V:893.0
+  👻 RIDE SIGNAL SHORT @ 7037.25 | ATR 4.77 | shadow only (signal #3 today)
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.081% | 🔺 7044.50 🔻 7040.25
+  📡 RSI: 25.3 | MACD: -5.02 | ATR: 4.77
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+3,562.50
+  💰 Daily P&L: $-6,375.00
+  📋 Order 1425 status: Cancelled
+  ✅ Fill: BOT 3.0 @ 7034.5
+  📋 Order 1426 status: Submitted
+  ✅ Fill: BOT 2.0 @ 7034.5
+  📋 Order 1426 status: Filled
+
+[2026-12-14 11:16] O:7037.50 H:7038.50 L:7028.25 C:7028.75 V:2961.0
+  👻 RIDE SIGNAL SHORT @ 7028.75 | ATR 5.14 | shadow only (signal #4 today)
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.088% | 🔺 7043.75 🔻 7037.25
+  📡 RSI: 21.5 | MACD: -5.90 | ATR: 5.14
+  📊 Filled: 1 | Pending: 0
+  📍 SHORT @ 7051.50 | SL: 7062.75 | TP: 7034.50 | P&L: $+5,687.50
+2026-12-14 12:17:05 | ERROR    | Error 10147, reqId 1425: OrderId 1425 that needs to be cancelled is not found.
+  ✅ EXIT SHORT @ 7034.50 | Take Profit
+     P&L: +17.00 pts ($+4,250.00) | Daily: $-2,125.00
+  ⏸️ Cooldown: 2 bar(s) remaining after exit
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:17] O:7029.00 H:7029.00 L:7019.50 C:7021.00 V:2990.0
+  👻 RIDE SIGNAL SHORT @ 7021.00 | ATR 5.55 | shadow only (signal #5 today)
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.095% | 🔺 7038.50 🔻 7028.25
+  📡 RSI: 18.2 | MACD: -7.14 | ATR: 5.55
+  📊 Filled: 0 | Pending: 0
+  ⏸️ Cooldown: 1 bar(s) remaining after exit
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:18] O:7020.75 H:7021.25 L:7014.75 C:7015.50 V:2611.0
+  👻 RIDE SIGNAL SHORT @ 7015.50 | ATR 5.80 | shadow only (signal #6 today)
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.099% | 🔺 7029.00 🔻 7019.50
+  📡 RSI: 17.0 | MACD: -8.46 | ATR: 5.80
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 1% | RSI: 17.0
+  👻 SHADOW WOULD BLOCK LONG: persistent 15/15 | rangeextreme 1%
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:19] O:7015.25 H:7025.00 L:7015.00 C:7025.00 V:2543.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.104% | 🔺 7021.25 🔻 7014.75
+  📡 RSI: 30.7 | MACD: -8.65 | ATR: 6.09
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 9% | RSI: 30.7
+  👻 SHADOW WOULD BLOCK LONG: persistent 15/15
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:20] O:7025.00 H:7030.75 L:7023.75 C:7027.75 V:1827.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.105% | 🔺 7025.00 🔻 7015.00
+  📡 RSI: 31.0 | MACD: -8.47 | ATR: 6.14
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 11% | RSI: 31.0
+  👻 SHADOW WOULD BLOCK LONG: persistent 15/15
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:21] O:7027.75 H:7030.50 L:7025.75 C:7030.00 V:1290.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.106% | 🔺 7030.75 🔻 7023.75
+  📡 RSI: 30.7 | MACD: -8.06 | ATR: 6.20
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 13% | RSI: 30.7
+  👻 SHADOW WOULD BLOCK LONG: persistent 15/15
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:22] O:7030.25 H:7030.50 L:7026.00 C:7029.00 V:852.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.106% | 🔺 7030.50 🔻 7025.75
+  📡 RSI: 32.1 | MACD: -7.73 | ATR: 6.20
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 12% | RSI: 32.1
+  👻 SHADOW WOULD BLOCK LONG: persistent 15/15
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:23] O:7029.00 H:7032.50 L:7028.50 C:7031.50 V:1110.0
+  🏳️ Trend-day flag cleared | -57.00 from open | clean 0.49
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.101% | 🔺 7030.50 🔻 7026.00
+  📡 RSI: 39.2 | MACD: -7.18 | ATR: 5.95
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 15% | RSI: 39.2
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:24] O:7032.00 H:7032.50 L:7027.50 C:7028.75 V:989.0
+  🚩 TREND DAY DOWN flagged | -59.75 from open 7088.50 | clean 0.52
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.102% | 🔺 7032.50 🔻 7028.50
+  📡 RSI: 39.4 | MACD: -6.89 | ATR: 6.00
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 12% | RSI: 39.4
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:25] O:7028.75 H:7029.75 L:7022.50 C:7024.25 V:1095.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.106% | 🔺 7032.50 🔻 7027.50
+  📡 RSI: 32.3 | MACD: -6.94 | ATR: 6.23
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:26] O:7024.25 H:7024.25 L:7019.50 C:7019.50 V:1121.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.108% | 🔺 7029.75 🔻 7022.50
+  📡 RSI: 28.8 | MACD: -7.28 | ATR: 6.32
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:27] O:7019.50 H:7019.50 L:7007.50 C:7011.00 V:2092.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.118% | 🔺 7024.25 🔻 7019.50
+  📡 RSI: 25.5 | MACD: -8.14 | ATR: 6.88
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:28] O:7011.25 H:7013.25 L:7008.75 C:7011.00 V:1259.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.118% | 🔺 7019.50 🔻 7007.50
+  📡 RSI: 26.9 | MACD: -8.72 | ATR: 6.89
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:29] O:7011.50 H:7015.75 L:7010.25 C:7012.00 V:1079.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.117% | 🔺 7013.25 🔻 7008.75
+  📡 RSI: 29.4 | MACD: -9.00 | ATR: 6.82
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:30] O:7012.00 H:7013.00 L:7004.75 C:7005.25 V:1399.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.114% | 🔺 7015.75 🔻 7010.25
+  📡 RSI: 30.3 | MACD: -9.65 | ATR: 6.68
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:31] O:7005.25 H:7015.75 L:7005.25 C:7015.50 V:1503.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.115% | 🔺 7013.00 🔻 7004.75
+  📡 RSI: 45.6 | MACD: -9.23 | ATR: 6.75
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:32] O:7015.50 H:7021.00 L:7015.50 C:7020.00 V:1506.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.114% | 🔺 7015.75 🔻 7005.25
+  📡 RSI: 53.7 | MACD: -8.44 | ATR: 6.68
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:33] O:7020.00 H:7023.50 L:7018.75 C:7023.25 V:918.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.108% | 🔺 7021.00 🔻 7015.50
+  📡 RSI: 48.4 | MACD: -7.47 | ATR: 6.30
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:34] O:7023.50 H:7025.50 L:7021.25 C:7025.25 V:730.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.104% | 🔺 7023.50 🔻 7018.75
+  📡 RSI: 47.7 | MACD: -6.46 | ATR: 6.11
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:35] O:7025.25 H:7026.00 L:7013.25 C:7013.50 V:1495.0
+  👻 RIDE SIGNAL SHORT @ 7013.50 | ATR 6.68 | shadow only (signal #7 today)
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.114% | 🔺 7025.50 🔻 7021.25
+  📡 RSI: 37.0 | MACD: -6.53 | ATR: 6.68
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:36] O:7013.50 H:7015.25 L:7010.75 C:7013.75 V:1054.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.114% | 🔺 7026.00 🔻 7013.25
+  📡 RSI: 37.8 | MACD: -6.50 | ATR: 6.68
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:37] O:7013.75 H:7020.75 L:7013.75 C:7020.00 V:1180.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.118% | 🔺 7015.25 🔻 7010.75
+  📡 RSI: 41.4 | MACD: -5.90 | ATR: 6.89
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:38] O:7020.00 H:7025.25 L:7019.50 C:7025.00 V:986.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.119% | 🔺 7020.75 🔻 7013.75
+  📡 RSI: 47.3 | MACD: -4.96 | ATR: 6.95
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:39] O:7025.25 H:7030.75 L:7025.25 C:7028.00 V:1169.0
+  🏳️ Trend-day flag cleared | -60.50 from open | clean 0.48
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.117% | 🔺 7025.25 🔻 7019.50
+  📡 RSI: 52.8 | MACD: -3.93 | ATR: 6.84
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:40] O:7028.25 H:7029.50 L:7022.00 C:7022.50 V:1493.0
+  🚩 TREND DAY DOWN flagged | -66.00 from open 7088.50 | clean 0.53
+  👻 RIDE SIGNAL SHORT @ 7022.50 | ATR 7.04 | shadow only (signal #8 today)
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.120% | 🔺 7030.75 🔻 7025.25
+  📡 RSI: 52.2 | MACD: -3.52 | ATR: 7.04
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:41] O:7022.75 H:7025.50 L:7021.75 C:7024.75 V:1030.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.110% | 🔺 7029.50 🔻 7022.00
+  📡 RSI: 61.1 | MACD: -2.97 | ATR: 6.45
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:42] O:7024.75 H:7028.25 L:7024.75 C:7028.00 V:799.0
+  🏳️ Trend-day flag cleared | -60.50 from open | clean 0.48
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.109% | 🔺 7025.50 🔻 7021.75
+  📡 RSI: 63.1 | MACD: -2.25 | ATR: 6.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:43] O:7028.00 H:7029.25 L:7025.50 C:7026.25 V:455.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.107% | 🔺 7028.25 🔻 7024.75
+  📡 RSI: 60.8 | MACD: -1.80 | ATR: 6.25
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:44] O:7026.25 H:7027.00 L:7024.75 C:7026.00 V:486.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.099% | 🔺 7029.25 🔻 7025.50
+  📡 RSI: 67.5 | MACD: -1.45 | ATR: 5.82
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:45] O:7026.00 H:7026.00 L:7020.75 C:7023.50 V:871.0
+  🚩 TREND DAY DOWN flagged | -65.00 from open 7088.50 | clean 0.52
+  👻 RIDE SIGNAL SHORT @ 7023.50 | ATR 5.45 | shadow only (signal #9 today)
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.093% | 🔺 7027.00 🔻 7024.75
+  📡 RSI: 57.8 | MACD: -1.36 | ATR: 5.45
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:46] O:7023.75 H:7026.75 L:7022.25 C:7025.50 V:548.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.092% | 🔺 7026.00 🔻 7020.75
+  📡 RSI: 55.6 | MACD: -1.11 | ATR: 5.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:47] O:7025.75 H:7027.00 L:7024.00 C:7025.50 V:450.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.090% | 🔺 7026.75 🔻 7022.25
+  📡 RSI: 52.5 | MACD: -0.90 | ATR: 5.25
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:48] O:7025.50 H:7027.00 L:7023.75 C:7025.50 V:420.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.088% | 🔺 7027.00 🔻 7024.00
+  📡 RSI: 50.3 | MACD: -0.73 | ATR: 5.18
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:49] O:7025.75 H:7031.25 L:7024.50 C:7031.00 V:692.0
+  🏳️ Trend-day flag cleared | -57.50 from open | clean 0.46
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.081% | 🔺 7027.00 🔻 7023.75
+  📡 RSI: 73.3 | MACD: -0.15 | ATR: 4.75
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:50] O:7031.00 H:7031.25 L:7025.50 C:7026.75 V:649.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.083% | 🔺 7031.25 🔻 7024.50
+  📡 RSI: 65.7 | MACD: -0.03 | ATR: 4.84
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:51] O:7026.75 H:7028.75 L:7026.00 C:7027.50 V:580.0
+  📈 Trend: moderate_bearish (raw: moderate_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7031.25 🔻 7025.50
+  📡 RSI: 60.4 | MACD: 0.12 | ATR: 4.54
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 18% | RSI: 60.4
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:52] O:7027.75 H:7029.75 L:7026.25 C:7026.25 V:459.0
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7028.75 🔻 7026.00
+  📡 RSI: 51.9 | MACD: 0.14 | ATR: 4.38
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 17% | RSI: 51.9
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:53] O:7026.25 H:7028.50 L:7025.00 C:7025.50 V:477.0
+  🚩 TREND DAY DOWN flagged | -63.00 from open 7088.50 | clean 0.50
+  👻 RIDE SIGNAL SHORT @ 7025.50 | ATR 4.21 | shadow only (signal #10 today)
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7029.75 🔻 7026.25
+  📡 RSI: 45.8 | MACD: 0.10 | ATR: 4.21
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 17% | RSI: 45.8
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:54] O:7025.25 H:7027.25 L:7022.50 C:7022.50 V:591.0
+  👻 RIDE SIGNAL SHORT @ 7022.50 | ATR 4.02 | shadow only (signal #11 today)
+  📈 Trend: moderate_bullish (raw: moderate_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7028.50 🔻 7025.00
+  📡 RSI: 50.0 | MACD: -0.18 | ATR: 4.02
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 14% | RSI: 50.0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:55] O:7022.50 H:7023.25 L:7019.75 C:7021.25 V:841.0
+  👻 RIDE SIGNAL SHORT @ 7021.25 | ATR 4.00 | shadow only (signal #12 today)
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7027.25 🔻 7022.50
+  📡 RSI: 43.4 | MACD: -0.50 | ATR: 4.00
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 13% | RSI: 43.4
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:56] O:7021.25 H:7022.75 L:7020.00 C:7021.00 V:558.0
+  📈 Trend: moderate_bearish (raw: strong_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7023.25 🔻 7019.75
+  📡 RSI: 35.1 | MACD: -0.76 | ATR: 3.95
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 13% | RSI: 35.1
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:57] O:7021.00 H:7022.50 L:7019.75 C:7021.50 V:453.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7022.75 🔻 7020.00
+  📡 RSI: 39.3 | MACD: -0.91 | ATR: 3.88
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 13% | RSI: 39.3
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:58] O:7021.00 H:7021.25 L:7015.50 C:7016.25 V:835.0
+  👻 RIDE SIGNAL SHORT @ 7016.25 | ATR 4.14 | shadow only (signal #13 today)
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7022.50 🔻 7019.75
+  📡 RSI: 32.1 | MACD: -1.44 | ATR: 4.14
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 9% | RSI: 32.1
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 11:59] O:7016.50 H:7018.75 L:7015.00 C:7018.75 V:1065.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.25 🔻 7015.50
+  📡 RSI: 41.3 | MACD: -1.64 | ATR: 4.04
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 11% | RSI: 41.3
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:00] O:7018.75 H:7019.75 L:7014.25 C:7018.50 V:1086.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7018.75 🔻 7015.00
+  📡 RSI: 36.3 | MACD: -1.80 | ATR: 4.11
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 11% | RSI: 36.3
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:01] O:7018.75 H:7019.50 L:7014.50 C:7014.75 V:678.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7019.75 🔻 7014.25
+  📡 RSI: 31.6 | MACD: -2.20 | ATR: 4.25
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 8% | RSI: 31.6
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:02] O:7015.00 H:7017.25 L:7014.75 C:7016.25 V:415.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7019.50 🔻 7014.50
+  📡 RSI: 35.0 | MACD: -2.37 | ATR: 4.20
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 9% | RSI: 35.0
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:03] O:7016.50 H:7019.00 L:7015.25 C:7016.75 V:720.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.25 🔻 7014.75
+  📡 RSI: 22.3 | MACD: -2.44 | ATR: 3.98
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 10% | RSI: 22.3
+  🚩 Trend-day lockout: no LONG against a trend day DOWN
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:04] O:7016.75 H:7017.00 L:7013.75 C:7015.25 V:624.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7019.00 🔻 7015.25
+  📡 RSI: 25.0 | MACD: -2.58 | ATR: 3.80
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:05] O:7015.25 H:7020.75 L:7014.25 C:7020.75 V:651.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7017.00 🔻 7013.75
+  📡 RSI: 37.8 | MACD: -2.23 | ATR: 4.07
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:06] O:7020.75 H:7023.00 L:7020.25 C:7023.00 V:901.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7020.75 🔻 7014.25
+  📡 RSI: 44.3 | MACD: -1.74 | ATR: 4.02
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:07] O:7023.25 H:7026.50 L:7022.50 C:7023.75 V:1030.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7023.00 🔻 7020.25
+  📡 RSI: 47.0 | MACD: -1.29 | ATR: 4.05
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:08] O:7024.00 H:7025.50 L:7023.00 C:7023.00 V:423.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7026.50 🔻 7022.50
+  📡 RSI: 50.9 | MACD: -0.97 | ATR: 3.89
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:09] O:7023.00 H:7027.75 L:7022.00 C:7026.50 V:720.0
+  🏳️ Trend-day flag cleared | -62.00 from open | clean 0.50
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7025.50 🔻 7023.00
+  📡 RSI: 59.1 | MACD: -0.44 | ATR: 4.05
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:10] O:7026.25 H:7026.25 L:7018.25 C:7019.25 V:804.0
+  🚩 TREND DAY DOWN flagged | -69.25 from open 7088.50 | clean 0.55
+  👻 RIDE SIGNAL SHORT @ 7019.25 | ATR 4.45 | shadow only (signal #14 today)
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7027.75 🔻 7022.00
+  📡 RSI: 47.6 | MACD: -0.59 | ATR: 4.45
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:11] O:7019.25 H:7024.00 L:7019.00 C:7023.75 V:662.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7026.25 🔻 7018.25
+  📡 RSI: 52.8 | MACD: -0.34 | ATR: 4.61
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:12] O:7023.75 H:7025.00 L:7021.50 C:7024.50 V:466.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7024.00 🔻 7019.00
+  📡 RSI: 61.7 | MACD: -0.09 | ATR: 4.43
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:13] O:7024.50 H:7029.75 L:7024.50 C:7029.50 V:582.0
+  🏳️ Trend-day flag cleared | -59.00 from open | clean 0.47
+  📈 Trend: strong_bearish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7025.00 🔻 7021.50
+  📡 RSI: 64.2 | MACD: 0.51 | ATR: 4.54
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:14] O:7029.75 H:7032.25 L:7028.50 C:7029.00 V:768.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7029.75 🔻 7024.50
+  📡 RSI: 63.8 | MACD: 0.94 | ATR: 4.41
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:15] O:7029.00 H:7029.25 L:7024.75 C:7025.75 V:738.0
+  🚩 TREND DAY DOWN flagged | -62.75 from open 7088.50 | clean 0.50
+  👻 RIDE SIGNAL SHORT @ 7025.75 | ATR 4.38 | shadow only (signal #15 today)
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7032.25 🔻 7028.50
+  📡 RSI: 64.7 | MACD: 1.00 | ATR: 4.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:16] O:7025.75 H:7026.75 L:7022.50 C:7024.25 V:470.0
+  👻 RIDE SIGNAL SHORT @ 7024.25 | ATR 4.50 | shadow only (signal #16 today)
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7029.25 🔻 7024.75
+  📡 RSI: 60.7 | MACD: 0.92 | ATR: 4.50
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:17] O:7024.00 H:7025.25 L:7022.75 C:7022.75 V:244.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7026.75 🔻 7022.50
+  📡 RSI: 57.8 | MACD: 0.72 | ATR: 4.41
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:18] O:7022.75 H:7024.25 L:7021.50 C:7022.75 V:480.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7025.25 🔻 7022.75
+  📡 RSI: 60.1 | MACD: 0.56 | ATR: 4.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:19] O:7022.75 H:7024.00 L:7020.00 C:7021.25 V:756.0
+  👻 RIDE SIGNAL SHORT @ 7021.25 | ATR 4.20 | shadow only (signal #17 today)
+  📈 Trend: moderate_bullish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7024.25 🔻 7021.50
+  📡 RSI: 50.8 | MACD: 0.31 | ATR: 4.20
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:20] O:7021.25 H:7021.75 L:7017.00 C:7017.50 V:529.0
+  👻 RIDE SIGNAL SHORT @ 7017.50 | ATR 4.34 | shadow only (signal #18 today)
+  📈 Trend: moderate_bullish (raw: strong_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7024.00 🔻 7020.00
+  📡 RSI: 42.0 | MACD: -0.19 | ATR: 4.34
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:21] O:7017.25 H:7022.50 L:7017.00 C:7021.75 V:638.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7021.75 🔻 7017.00
+  📡 RSI: 47.4 | MACD: -0.24 | ATR: 4.45
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:22] O:7022.00 H:7029.25 L:7021.50 C:7028.75 V:731.0
+  🏳️ Trend-day flag cleared | -59.75 from open | clean 0.48
+  📈 Trend: strong_bearish (raw: strong_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.082% | 🔺 7022.50 🔻 7017.00
+  📡 RSI: 56.5 | MACD: 0.28 | ATR: 4.82
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 19% | RSI: 56.5
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:23] O:7029.00 H:7031.25 L:7027.00 C:7028.00 V:544.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7029.25 🔻 7021.50
+  📡 RSI: 51.8 | MACD: 0.63 | ATR: 4.71
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 19% | RSI: 51.8
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:24] O:7028.25 H:7028.75 L:7025.25 C:7025.25 V:324.0
+  🚩 TREND DAY DOWN flagged | -63.25 from open 7088.50 | clean 0.50
+  👻 RIDE SIGNAL SHORT @ 7025.25 | ATR 4.38 | shadow only (signal #19 today)
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7031.25 🔻 7027.00
+  📡 RSI: 58.1 | MACD: 0.67 | ATR: 4.38
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 16% | RSI: 58.1
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:25] O:7025.50 H:7027.75 L:7025.00 C:7027.00 V:364.0
+  🏳️ Trend-day flag cleared | -61.50 from open | clean 0.49
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7028.75 🔻 7025.25
+  📡 RSI: 54.7 | MACD: 0.84 | ATR: 4.21
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 18% | RSI: 54.7
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:26] O:7026.75 H:7029.25 L:7025.25 C:7029.25 V:349.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7027.75 🔻 7025.00
+  📡 RSI: 56.6 | MACD: 1.14 | ATR: 4.25
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 20% | RSI: 56.6
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:27] O:7029.50 H:7030.75 L:7028.00 C:7029.00 V:423.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7029.25 🔻 7025.25
+  📡 RSI: 49.2 | MACD: 1.34 | ATR: 4.07
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 19% | RSI: 49.2
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:28] O:7029.00 H:7030.50 L:7028.75 C:7030.25 V:351.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7030.75 🔻 7028.00
+  📡 RSI: 52.0 | MACD: 1.59 | ATR: 3.93
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 20% | RSI: 52.0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:29] O:7030.25 H:7032.50 L:7029.00 C:7032.00 V:354.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7030.50 🔻 7028.75
+  📡 RSI: 60.3 | MACD: 1.90 | ATR: 3.86
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 22% | RSI: 60.3
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:30] O:7032.25 H:7037.50 L:7031.75 C:7037.00 V:1275.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7032.50 🔻 7029.00
+  📡 RSI: 68.9 | MACD: 2.52 | ATR: 3.96
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 26% | RSI: 68.9
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:31] O:7037.25 H:7038.75 L:7036.50 C:7038.00 V:994.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7037.50 🔻 7031.75
+  📡 RSI: 72.9 | MACD: 3.06 | ATR: 3.95
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 27% | RSI: 72.9
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:32] O:7038.00 H:7038.75 L:7036.25 C:7037.75 V:600.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7038.75 🔻 7036.50
+  📡 RSI: 72.4 | MACD: 3.42 | ATR: 3.93
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 26% | RSI: 72.4
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:33] O:7038.00 H:7039.75 L:7036.75 C:7038.75 V:734.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7038.75 🔻 7036.25
+  📡 RSI: 76.5 | MACD: 3.75 | ATR: 3.86
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:34] O:7038.75 H:7042.00 L:7038.50 C:7041.75 V:772.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7039.75 🔻 7036.75
+  📡 RSI: 87.6 | MACD: 4.21 | ATR: 3.77
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:35] O:7041.75 H:7044.00 L:7040.25 C:7044.00 V:605.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7042.00 🔻 7038.50
+  📡 RSI: 86.8 | MACD: 4.69 | ATR: 3.64
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:36] O:7044.25 H:7046.75 L:7042.50 C:7043.00 V:813.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7044.00 🔻 7040.25
+  📡 RSI: 79.4 | MACD: 4.94 | ATR: 3.39
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 31% | RSI: 79.4
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:37] O:7043.75 H:7046.25 L:7043.25 C:7044.50 V:592.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7046.75 🔻 7042.50
+  📡 RSI: 83.0 | MACD: 5.20 | ATR: 3.32
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 32% | RSI: 83.0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:38] O:7044.75 H:7046.50 L:7044.50 C:7045.50 V:452.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7046.25 🔻 7043.25
+  📡 RSI: 93.5 | MACD: 5.42 | ATR: 3.21
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 33% | RSI: 93.5
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:39] O:7045.75 H:7047.00 L:7044.75 C:7045.00 V:501.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7046.50 🔻 7044.50
+  📡 RSI: 90.9 | MACD: 5.49 | ATR: 3.18
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:40] O:7045.00 H:7047.25 L:7043.00 C:7044.75 V:550.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7047.00 🔻 7044.75
+  📡 RSI: 88.8 | MACD: 5.47 | ATR: 3.20
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:41] O:7045.00 H:7049.50 L:7045.00 C:7048.75 V:1145.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7047.25 🔻 7043.00
+  📡 RSI: 91.6 | MACD: 5.71 | ATR: 3.34
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:42] O:7048.75 H:7052.50 L:7048.75 C:7052.25 V:1236.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7049.50 🔻 7045.00
+  📡 RSI: 92.3 | MACD: 6.10 | ATR: 3.48
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:43] O:7052.50 H:7052.75 L:7049.50 C:7050.75 V:644.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7052.50 🔻 7048.75
+  📡 RSI: 86.4 | MACD: 6.23 | ATR: 3.46
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:44] O:7050.50 H:7051.75 L:7048.50 C:7051.25 V:537.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7052.75 🔻 7049.50
+  📡 RSI: 83.5 | MACD: 6.29 | ATR: 3.29
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:45] O:7051.00 H:7052.50 L:7047.00 C:7048.75 V:709.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7051.75 🔻 7048.50
+  📡 RSI: 73.6 | MACD: 6.08 | ATR: 3.52
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:46] O:7048.50 H:7050.50 L:7047.75 C:7050.50 V:429.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7052.50 🔻 7047.00
+  📡 RSI: 76.3 | MACD: 5.97 | ATR: 3.54
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:47] O:7050.50 H:7052.00 L:7049.50 C:7051.50 V:304.0
+  📈 Trend: strong_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7050.50 🔻 7047.75
+  📡 RSI: 76.3 | MACD: 5.91 | ATR: 3.50
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:48] O:7051.50 H:7051.50 L:7047.50 C:7048.50 V:601.0
+  📈 Trend: strong_bullish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7052.00 🔻 7049.50
+  📡 RSI: 63.9 | MACD: 5.55 | ATR: 3.54
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:49] O:7048.50 H:7049.00 L:7046.25 C:7048.75 V:531.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7051.50 🔻 7047.50
+  📡 RSI: 60.7 | MACD: 5.22 | ATR: 3.46
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:50] O:7048.75 H:7050.00 L:7047.00 C:7047.25 V:402.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7049.00 🔻 7046.25
+  📡 RSI: 59.3 | MACD: 4.79 | ATR: 3.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:51] O:7047.00 H:7048.25 L:7045.75 C:7047.75 V:570.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7050.00 🔻 7047.00
+  📡 RSI: 57.5 | MACD: 4.43 | ATR: 3.32
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:52] O:7048.00 H:7049.00 L:7046.25 C:7048.50 V:422.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7048.25 🔻 7045.75
+  📡 RSI: 57.0 | MACD: 4.16 | ATR: 3.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:53] O:7048.00 H:7049.00 L:7046.75 C:7047.50 V:319.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7049.00 🔻 7046.25
+  📡 RSI: 55.7 | MACD: 3.83 | ATR: 3.38
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:54] O:7047.50 H:7047.75 L:7045.00 C:7046.50 V:468.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7049.00 🔻 7046.75
+  📡 RSI: 53.8 | MACD: 3.44 | ATR: 3.27
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:55] O:7046.50 H:7046.75 L:7044.00 C:7044.25 V:442.0
+  📈 Trend: moderate_bullish | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7047.75 🔻 7045.00
+  📡 RSI: 39.3 | MACD: 2.92 | ATR: 3.12
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:56] O:7044.25 H:7045.75 L:7043.00 C:7043.00 V:681.0
+  📈 Trend: moderate_bullish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7046.75 🔻 7044.00
+  📡 RSI: 25.3 | MACD: 2.37 | ATR: 3.05
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:57] O:7042.75 H:7044.25 L:7042.00 C:7044.00 V:821.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7045.75 🔻 7043.00
+  📡 RSI: 31.5 | MACD: 2.00 | ATR: 2.98
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:58] O:7044.00 H:7045.50 L:7043.00 C:7045.50 V:541.0
+  📈 Trend: moderate_bearish (raw: moderate_bullish) | 🌍 Regime: trending_bullish
+  🗺️  Grid: 0.080% | 🔺 7044.25 🔻 7042.00
+  📡 RSI: 35.1 | MACD: 1.81 | ATR: 2.93
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 12:59] O:7045.00 H:7045.75 L:7042.50 C:7043.50 V:658.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7045.50 🔻 7043.00
+  📡 RSI: 36.0 | MACD: 1.47 | ATR: 2.77
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 31% | RSI: 36.0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:00] O:7043.25 H:7044.75 L:7040.75 C:7044.75 V:788.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7045.75 🔻 7042.50
+  📡 RSI: 34.2 | MACD: 1.30 | ATR: 2.86
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 32% | RSI: 34.2
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:01] O:7045.00 H:7046.75 L:7044.75 C:7045.00 V:670.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7044.75 🔻 7040.75
+  📡 RSI: 31.4 | MACD: 1.16 | ATR: 2.82
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 32% | RSI: 31.4
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:02] O:7045.00 H:7047.00 L:7043.75 C:7045.50 V:520.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7046.75 🔻 7044.75
+  📡 RSI: 40.0 | MACD: 1.08 | ATR: 2.77
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 33% | RSI: 40.0
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:03] O:7045.75 H:7047.50 L:7044.25 C:7047.25 V:476.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7047.00 🔻 7043.75
+  📡 RSI: 45.5 | MACD: 1.15 | ATR: 2.80
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 34% | RSI: 45.5
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:04] O:7047.00 H:7047.50 L:7045.25 C:7046.00 V:455.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7047.50 🔻 7044.25
+  📡 RSI: 46.2 | MACD: 1.09 | ATR: 2.75
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 33% | RSI: 46.2
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:05] O:7046.00 H:7046.00 L:7038.00 C:7038.25 V:994.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7047.50 🔻 7045.25
+  📡 RSI: 29.8 | MACD: 0.41 | ATR: 3.14
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 27% | RSI: 29.8
+  📤 Limit BUY 10 @ 7038.25 submitted (ID: 1427)
+  📋 Order 1427 status: PreSubmitted
+  ✅ Fill: BOT 10.0 @ 7037.5
+  📋 Order 1427 status: Filled
+  ⬆️ LONG ORDER @ 7038.25 | Size: 1.00 | SL: 7032.00 | TP: 7047.75 [10cts]
+     Reason: Grid Long (sideways, RSI: 29.8)
+  🔬 SHADOW [long ranging]: 🟥 ROBUST WOULD BLOCK (1 filter)
+       MACD=BLOCK (+0.41 vs +1.09, Δ-0.68) | 5m=N/A (ranging)
+     ⏳ Order 1427 PENDING - awaiting fill confirmation
+  💰 Daily P&L: $-2,125.00
+  📤 Stop-Market SELL 10 @ 7029.50 submitted (ID: 1428) [OCA:exit_1427_1797275225]
+  📋 Order 1428 status: PreSubmitted
+  📤 Limit SELL 10 @ 7047.00 submitted (ID: 1429) [OCA:exit_1427_1797275225]
+  📋 Order 1429 status: PreSubmitted
+  ✅ FILL CONFIRMED: LONG @ 7037.50 (order 1427)
+     📊 Bracket placed: SL #1428 @ 7029.50 | TP #1429 @ 7047.00
+     Trail: off (ATR 3.14 < 4.5) — riding bracket to TP/SL
+
+[2026-12-14 13:06] O:7038.50 H:7038.50 L:7034.00 C:7035.75 V:1736.0
+  📈 Trend: moderate_bearish (raw: strong_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7046.00 🔻 7038.00
+  📡 RSI: 24.8 | MACD: -0.33 | ATR: 3.27
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-875.00
+  💰 Daily P&L: $-2,125.00
+  📋 Order 1429 status: Submitted
+
+[2026-12-14 13:07] O:7035.75 H:7037.75 L:7035.50 C:7037.50 V:699.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7038.50 🔻 7034.00
+  📡 RSI: 30.8 | MACD: -0.76 | ATR: 3.27
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $+0.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:08] O:7037.50 H:7037.75 L:7035.00 C:7037.75 V:416.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7037.75 🔻 7035.50
+  📡 RSI: 32.7 | MACD: -1.07 | ATR: 3.27
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $+125.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:09] O:7037.75 H:7038.50 L:7035.75 C:7037.00 V:508.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7037.75 🔻 7035.00
+  📡 RSI: 34.7 | MACD: -1.36 | ATR: 3.27
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-250.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:10] O:7037.25 H:7038.75 L:7035.75 C:7037.00 V:409.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7038.50 🔻 7035.75
+  📡 RSI: 36.7 | MACD: -1.57 | ATR: 3.29
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-250.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:11] O:7036.75 H:7037.00 L:7033.25 C:7036.75 V:535.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7038.75 🔻 7035.75
+  📡 RSI: 33.3 | MACD: -1.74 | ATR: 3.39
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-375.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:12] O:7036.50 H:7039.75 L:7036.00 C:7039.00 V:550.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7037.00 🔻 7033.25
+  📡 RSI: 35.6 | MACD: -1.68 | ATR: 3.48
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $+750.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:13] O:7039.25 H:7040.00 L:7036.75 C:7038.25 V:515.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7039.75 🔻 7036.00
+  📡 RSI: 37.6 | MACD: -1.66 | ATR: 3.48
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $+375.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:14] O:7038.25 H:7039.50 L:7036.75 C:7038.00 V:420.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7040.00 🔻 7036.75
+  📡 RSI: 33.3 | MACD: -1.65 | ATR: 3.39
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $+250.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:15] O:7038.25 H:7038.25 L:7033.75 C:7034.75 V:939.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7039.50 🔻 7036.75
+  📡 RSI: 28.0 | MACD: -1.89 | ATR: 3.57
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-1,375.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:16] O:7034.75 H:7036.50 L:7033.75 C:7035.25 V:756.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7038.25 🔻 7033.75
+  📡 RSI: 28.0 | MACD: -2.01 | ATR: 3.54
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-1,125.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:17] O:7035.25 H:7035.50 L:7032.75 C:7033.75 V:707.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7036.50 🔻 7033.75
+  📡 RSI: 20.7 | MACD: -2.20 | ATR: 3.50
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-1,875.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:18] O:7033.75 H:7035.75 L:7032.50 C:7033.75 V:570.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7035.50 🔻 7032.75
+  📡 RSI: 21.8 | MACD: -2.33 | ATR: 3.57
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-1,875.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:19] O:7033.75 H:7034.75 L:7032.75 C:7033.25 V:395.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7035.75 🔻 7032.50
+  📡 RSI: 32.8 | MACD: -2.44 | ATR: 3.14
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-2,125.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:20] O:7032.50 H:7033.75 L:7031.50 C:7033.25 V:480.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7034.75 🔻 7032.75
+  📡 RSI: 39.6 | MACD: -2.50 | ATR: 2.98
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-2,125.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:21] O:7033.25 H:7033.75 L:7031.00 C:7033.00 V:575.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7033.75 🔻 7031.50
+  📡 RSI: 28.6 | MACD: -2.54 | ATR: 3.02
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-2,250.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:22] O:7033.00 H:7035.75 L:7032.50 C:7035.50 V:534.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7033.75 🔻 7031.00
+  📡 RSI: 41.2 | MACD: -2.34 | ATR: 3.05
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-1,000.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:23] O:7035.50 H:7036.25 L:7033.50 C:7034.75 V:511.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7035.75 🔻 7032.50
+  📡 RSI: 41.2 | MACD: -2.22 | ATR: 3.05
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-1,375.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:24] O:7034.50 H:7035.00 L:7033.50 C:7034.50 V:621.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7036.25 🔻 7033.50
+  📡 RSI: 40.4 | MACD: -2.12 | ATR: 2.95
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-1,500.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:25] O:7034.25 H:7036.00 L:7033.50 C:7035.75 V:575.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7035.00 🔻 7033.50
+  📡 RSI: 46.4 | MACD: -1.91 | ATR: 2.86
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-875.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:26] O:7035.75 H:7036.25 L:7033.50 C:7036.00 V:294.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7036.00 🔻 7033.50
+  📡 RSI: 37.5 | MACD: -1.71 | ATR: 2.79
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-750.00
+  💰 Daily P&L: $-2,125.00
+
+[2026-12-14 13:27] O:7036.00 H:7036.00 L:7031.25 C:7031.75 V:616.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7036.25 🔻 7033.50
+  📡 RSI: 29.0 | MACD: -1.87 | ATR: 2.89
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-2,875.00
+  💰 Daily P&L: $-2,125.00
+  📋 Order 1429 status: PreSubmitted
+  📋 Order 1429 status: PendingCancel
+  ✅ Fill: SLD 1.0 @ 7029.5
+  📋 Order 1428 status: PreSubmitted
+  📋 Order 1428 status: Submitted
+  📋 Order 1429 status: Cancelled
+  ✅ Fill: SLD 9.0 @ 7022.5
+  📋 Order 1428 status: Filled
+
+[2026-12-14 13:28] O:7031.75 H:7032.25 L:7028.50 C:7029.25 V:1251.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7036.00 🔻 7031.25
+  📡 RSI: 25.4 | MACD: -2.18 | ATR: 2.96
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7037.50 | SL: 7029.50 | TP: 7047.00 | P&L: $-4,125.00
+2026-12-14 14:29:05 | ERROR    | Error 10147, reqId 1429: OrderId 1429 that needs to be cancelled is not found.
+  ❌ EXIT LONG @ 7023.20 | Stop Loss
+     P&L: -14.30 pts ($-7,150.00) | Daily: $-9,275.00
+  ⏸️ Cooldown: 2 bar(s) remaining after exit
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:29] O:7029.00 H:7031.25 L:7028.00 C:7031.00 V:947.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7032.25 🔻 7028.50
+  📡 RSI: 38.5 | MACD: -2.25 | ATR: 2.88
+  📊 Filled: 0 | Pending: 0
+  ⏸️ Cooldown: 1 bar(s) remaining after exit
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:30] O:7031.00 H:7032.25 L:7028.00 C:7030.25 V:965.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7031.25 🔻 7028.00
+  📡 RSI: 34.8 | MACD: -2.35 | ATR: 2.98
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:31] O:7030.25 H:7032.75 L:7030.25 C:7032.75 V:521.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7032.25 🔻 7028.00
+  📡 RSI: 47.1 | MACD: -2.19 | ATR: 2.96
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:32] O:7032.50 H:7034.25 L:7032.00 C:7033.50 V:723.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7032.75 🔻 7030.25
+  📡 RSI: 49.3 | MACD: -1.99 | ATR: 2.89
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:33] O:7033.75 H:7035.75 L:7032.75 C:7035.50 V:567.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7034.25 🔻 7032.00
+  📡 RSI: 55.7 | MACD: -1.64 | ATR: 2.96
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:34] O:7035.50 H:7037.75 L:7035.50 C:7037.00 V:902.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7035.75 🔻 7032.75
+  📡 RSI: 58.8 | MACD: -1.24 | ATR: 2.96
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:35] O:7036.75 H:7037.00 L:7034.00 C:7035.00 V:777.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7037.75 🔻 7035.50
+  📡 RSI: 54.3 | MACD: -1.06 | ATR: 2.98
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:36] O:7035.00 H:7036.00 L:7034.25 C:7035.75 V:679.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7037.00 🔻 7034.00
+  📡 RSI: 50.6 | MACD: -0.86 | ATR: 2.88
+  📊 Filled: 0 | Pending: 0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:37] O:7035.75 H:7036.50 L:7032.50 C:7033.00 V:606.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7036.00 🔻 7034.25
+  📡 RSI: 46.2 | MACD: -0.90 | ATR: 2.96
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 23% | RSI: 46.2
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:38] O:7033.00 H:7037.75 L:7033.00 C:7037.25 V:639.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7036.50 🔻 7032.50
+  📡 RSI: 55.0 | MACD: -0.59 | ATR: 3.20
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 26% | RSI: 55.0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:39] O:7037.00 H:7039.00 L:7037.00 C:7037.50 V:869.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7037.75 🔻 7033.00
+  📡 RSI: 53.3 | MACD: -0.32 | ATR: 3.16
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 26% | RSI: 53.3
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:40] O:7037.25 H:7037.50 L:7034.75 C:7035.50 V:567.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7039.00 🔻 7037.00
+  📡 RSI: 49.1 | MACD: -0.26 | ATR: 3.16
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 25% | RSI: 49.1
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:41] O:7035.25 H:7038.50 L:7035.00 C:7038.00 V:581.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7037.50 🔻 7034.75
+  📡 RSI: 61.9 | MACD: -0.01 | ATR: 3.07
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 27% | RSI: 61.9
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:42] O:7037.75 H:7040.25 L:7037.25 C:7039.50 V:800.0
+  📈 Trend: moderate_bearish (raw: moderate_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7038.50 🔻 7035.00
+  📡 RSI: 70.3 | MACD: 0.30 | ATR: 3.02
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 28% | RSI: 70.3
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:43] O:7039.25 H:7039.25 L:7036.00 C:7037.75 V:573.0
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7040.25 🔻 7037.25
+  📡 RSI: 63.4 | MACD: 0.40 | ATR: 3.04
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 26% | RSI: 63.4
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:44] O:7038.00 H:7039.50 L:7037.25 C:7038.25 V:628.0
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7039.25 🔻 7036.00
+  📡 RSI: 66.0 | MACD: 0.52 | ATR: 2.89
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 27% | RSI: 66.0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:45] O:7038.25 H:7038.50 L:7034.00 C:7034.00 V:615.0
+  📈 Trend: moderate_bullish (raw: strong_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7039.50 🔻 7037.25
+  📡 RSI: 52.3 | MACD: 0.26 | ATR: 3.04
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 23% | RSI: 52.3
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:46] O:7034.00 H:7034.50 L:7033.50 C:7033.50 V:529.0
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7038.50 🔻 7034.00
+  📡 RSI: 50.0 | MACD: 0.02 | ATR: 2.95
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 23% | RSI: 50.0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:47] O:7033.25 H:7034.25 L:7031.25 C:7031.75 V:669.0
+  📈 Trend: moderate_bullish (raw: strong_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7034.50 🔻 7033.50
+  📡 RSI: 42.9 | MACD: -0.31 | ATR: 2.95
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 22% | RSI: 42.9
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:48] O:7031.50 H:7034.25 L:7030.50 C:7034.25 V:704.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7034.25 🔻 7031.25
+  📡 RSI: 45.0 | MACD: -0.36 | ATR: 3.05
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 24% | RSI: 45.0
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:49] O:7034.25 H:7035.25 L:7033.75 C:7034.75 V:471.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7034.25 🔻 7030.50
+  📡 RSI: 49.5 | MACD: -0.36 | ATR: 2.95
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 24% | RSI: 49.5
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:50] O:7034.75 H:7036.75 L:7033.50 C:7034.25 V:436.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7035.25 🔻 7033.75
+  📡 RSI: 47.1 | MACD: -0.40 | ATR: 3.05
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 24% | RSI: 47.1
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:51] O:7034.50 H:7035.25 L:7032.75 C:7034.50 V:415.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7036.75 🔻 7033.50
+  📡 RSI: 53.3 | MACD: -0.40 | ATR: 2.95
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 24% | RSI: 53.3
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:52] O:7034.25 H:7035.00 L:7031.75 C:7033.00 V:384.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7035.25 🔻 7032.75
+  📡 RSI: 39.5 | MACD: -0.52 | ATR: 2.84
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 23% | RSI: 39.5
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:53] O:7032.75 H:7034.00 L:7031.00 C:7032.00 V:446.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7035.00 🔻 7031.75
+  📡 RSI: 36.9 | MACD: -0.69 | ATR: 2.91
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 22% | RSI: 36.9
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:54] O:7032.00 H:7032.50 L:7031.00 C:7032.25 V:411.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7034.00 🔻 7031.00
+  📡 RSI: 41.6 | MACD: -0.79 | ATR: 2.82
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 22% | RSI: 41.6
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:55] O:7032.25 H:7033.50 L:7030.50 C:7032.50 V:566.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7032.50 🔻 7031.00
+  📡 RSI: 33.8 | MACD: -0.84 | ATR: 2.79
+  📊 Filled: 0 | Pending: 0
+  🔲 Regime: RANGING | Range pos: 22% | RSI: 33.8
+  📤 Limit BUY 10 @ 7032.50 submitted (ID: 1430)
+  📋 Order 1430 status: PreSubmitted
+  ✅ Fill: BOT 1.0 @ 7032.5
+  📋 Order 1430 status: PreSubmitted
+  📋 Order 1430 status: Submitted
+  ⬆️ LONG ORDER @ 7032.50 | Size: 1.00 | SL: 7027.00 | TP: 7040.75 [10cts]
+     Reason: Grid Long (sideways, RSI: 33.8)
+  🔬 SHADOW [long ranging]: 🟥 ROBUST WOULD BLOCK (1 filter)
+       MACD=BLOCK (-0.84 vs -0.79, Δ-0.05) | 5m=N/A (ranging)
+     ⏳ Order 1430 PENDING - awaiting fill confirmation
+  💰 Daily P&L: $-9,275.00
+  ✅ Fill: BOT 4.0 @ 7032.5
+  📋 Order 1430 status: Submitted
+  ✅ Fill: BOT 3.0 @ 7032.5
+  📋 Order 1430 status: Submitted
+  ✅ Fill: BOT 2.0 @ 7032.5
+  📋 Order 1430 status: Filled
+  📤 Stop-Market SELL 10 @ 7024.50 submitted (ID: 1431) [OCA:exit_1430_1797278225]
+  📋 Order 1431 status: PreSubmitted
+  📤 Limit SELL 10 @ 7040.75 submitted (ID: 1432) [OCA:exit_1430_1797278225]
+  📋 Order 1432 status: PreSubmitted
+  ✅ FILL CONFIRMED: LONG @ 7032.50 (order 1430)
+     📊 Bracket placed: SL #1431 @ 7024.50 | TP #1432 @ 7040.75
+     Trail: off (ATR 2.79 < 4.5) — riding bracket to TP/SL
+
+[2026-12-14 13:56] O:7032.25 H:7034.75 L:7032.25 C:7034.00 V:651.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7033.50 🔻 7030.50
+  📡 RSI: 33.8 | MACD: -0.75 | ATR: 2.75
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $+750.00
+  💰 Daily P&L: $-9,275.00
+  📋 Order 1432 status: Submitted
+
+[2026-12-14 13:57] O:7033.50 H:7033.50 L:7032.25 C:7033.25 V:425.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7034.75 🔻 7032.25
+  📡 RSI: 35.9 | MACD: -0.73 | ATR: 2.62
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $+375.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:58] O:7033.25 H:7034.00 L:7032.50 C:7033.50 V:368.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7033.50 🔻 7032.25
+  📡 RSI: 34.9 | MACD: -0.69 | ATR: 2.57
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $+500.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 13:59] O:7033.75 H:7034.50 L:7030.75 C:7034.25 V:550.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7034.00 🔻 7032.50
+  📡 RSI: 51.0 | MACD: -0.59 | ATR: 2.52
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $+875.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:00] O:7034.25 H:7039.00 L:7033.00 C:7036.75 V:1311.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7034.50 🔻 7030.75
+  📡 RSI: 61.4 | MACD: -0.30 | ATR: 2.88
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $+2,125.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:01] O:7036.50 H:7036.75 L:7032.00 C:7032.75 V:857.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7039.00 🔻 7033.00
+  📡 RSI: 53.0 | MACD: -0.39 | ATR: 3.00
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $+125.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:02] O:7032.50 H:7033.50 L:7030.50 C:7031.25 V:565.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7036.75 🔻 7032.00
+  📡 RSI: 40.3 | MACD: -0.58 | ATR: 2.95
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-625.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:03] O:7031.00 H:7032.00 L:7030.75 C:7031.75 V:422.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7033.50 🔻 7030.50
+  📡 RSI: 40.3 | MACD: -0.68 | ATR: 2.93
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-375.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:04] O:7031.75 H:7032.00 L:7030.25 C:7031.25 V:460.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7032.00 🔻 7030.75
+  📡 RSI: 40.3 | MACD: -0.79 | ATR: 2.82
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-625.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:05] O:7031.25 H:7031.50 L:7028.50 C:7030.25 V:906.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7032.00 🔻 7030.25
+  📡 RSI: 36.9 | MACD: -0.95 | ATR: 2.86
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-1,125.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:06] O:7030.00 H:7030.00 L:7027.00 C:7027.00 V:783.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7031.50 🔻 7028.50
+  📡 RSI: 33.3 | MACD: -1.32 | ATR: 2.86
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-2,750.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:07] O:7027.00 H:7027.50 L:7024.75 C:7026.25 V:951.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7030.00 🔻 7027.00
+  📡 RSI: 33.8 | MACD: -1.66 | ATR: 2.84
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-3,125.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:08] O:7026.00 H:7028.50 L:7025.50 C:7028.25 V:703.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7027.50 🔻 7024.75
+  📡 RSI: 39.7 | MACD: -1.74 | ATR: 2.95
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-2,125.00
+  💰 Daily P&L: $-9,275.00
+
+[2026-12-14 14:09] O:7028.25 H:7028.25 L:7025.75 C:7025.75 V:412.0
+  🚩 TREND DAY DOWN flagged | -62.75 from open 7088.50 | clean 0.50
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7028.50 🔻 7025.50
+  📡 RSI: 34.5 | MACD: -1.99 | ATR: 2.91
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-3,375.00
+  💰 Daily P&L: $-9,275.00
+  📋 Order 1432 status: PreSubmitted
+  📋 Order 1432 status: PendingCancel
+  ✅ Fill: SLD 10.0 @ 7024.25
+  📋 Order 1431 status: Filled
+  📋 Order 1432 status: Cancelled
+
+[2026-12-14 14:10] O:7025.75 H:7026.50 L:7022.00 C:7023.00 V:873.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7028.25 🔻 7025.75
+  📡 RSI: 26.1 | MACD: -2.38 | ATR: 3.05
+  📊 Filled: 1 | Pending: 0
+  📍 LONG @ 7032.50 | SL: 7024.50 | TP: 7040.75 | P&L: $-4,750.00
+2026-12-14 15:11:05 | ERROR    | Error 10147, reqId 1432: OrderId 1432 that needs to be cancelled is not found.
+  ❌ EXIT LONG @ 7024.25 | Stop Loss
+     P&L: -8.25 pts ($-4,125.00) | Daily: $-13,400.00
+  ⏸️ Cooldown: 2 bar(s) remaining after exit
+  💰 Daily P&L: $-13,400.00
+
+[2026-12-14 14:11] O:7022.75 H:7025.00 L:7021.75 C:7024.50 V:771.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7026.50 🔻 7022.00
+  📡 RSI: 31.6 | MACD: -2.54 | ATR: 3.16
+  📊 Filled: 0 | Pending: 0
+  🛑 MAX DAILY LOSS REACHED ($-13,400.00) — no new entries today
+
+[2026-12-14 14:12] O:7024.25 H:7024.25 L:7021.25 C:7021.25 V:547.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7025.00 🔻 7021.75
+  📡 RSI: 27.1 | MACD: -2.89 | ATR: 3.29
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:13] O:7021.00 H:7022.00 L:7020.00 C:7021.00 V:824.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7024.25 🔻 7021.25
+  📡 RSI: 24.8 | MACD: -3.16 | ATR: 3.16
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:14] O:7020.75 H:7021.50 L:7016.75 C:7017.00 V:1045.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7022.00 🔻 7020.00
+  📡 RSI: 14.4 | MACD: -3.65 | ATR: 3.07
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:15] O:7016.75 H:7021.50 L:7016.50 C:7021.50 V:906.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.50 🔻 7016.75
+  📡 RSI: 30.1 | MACD: -3.63 | ATR: 3.09
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:16] O:7021.50 H:7023.25 L:7020.75 C:7021.75 V:715.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.50 🔻 7016.50
+  📡 RSI: 32.4 | MACD: -3.56 | ATR: 3.05
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:17] O:7021.75 H:7022.50 L:7020.00 C:7020.50 V:812.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7023.25 🔻 7020.75
+  📡 RSI: 29.7 | MACD: -3.56 | ATR: 3.14
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:18] O:7020.50 H:7021.50 L:7018.50 C:7021.50 V:784.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7022.50 🔻 7020.00
+  📡 RSI: 32.7 | MACD: -3.44 | ATR: 3.23
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:19] O:7021.25 H:7021.75 L:7019.25 C:7020.50 V:663.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.50 🔻 7018.50
+  📡 RSI: 32.7 | MACD: -3.38 | ATR: 3.20
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:20] O:7020.50 H:7021.75 L:7018.00 C:7018.75 V:1047.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.75 🔻 7019.25
+  📡 RSI: 34.6 | MACD: -3.44 | ATR: 3.23
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:21] O:7019.00 H:7019.50 L:7017.25 C:7017.25 V:586.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.75 🔻 7018.00
+  📡 RSI: 33.6 | MACD: -3.57 | ATR: 3.20
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:22] O:7017.50 H:7017.75 L:7014.00 C:7016.75 V:1722.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7019.50 🔻 7017.25
+  📡 RSI: 27.9 | MACD: -3.67 | ATR: 3.25
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:23] O:7017.00 H:7018.00 L:7014.75 C:7015.75 V:1099.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.75 🔻 7014.00
+  📡 RSI: 29.6 | MACD: -3.79 | ATR: 3.30
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:24] O:7015.75 H:7018.00 L:7015.00 C:7015.50 V:589.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7018.00 🔻 7014.75
+  📡 RSI: 33.0 | MACD: -3.85 | ATR: 3.20
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:25] O:7015.25 H:7017.00 L:7013.00 C:7016.25 V:1552.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7018.00 🔻 7015.00
+  📡 RSI: 30.6 | MACD: -3.80 | ATR: 3.25
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:26] O:7016.50 H:7017.50 L:7015.50 C:7016.75 V:743.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.00 🔻 7013.00
+  📡 RSI: 37.8 | MACD: -3.68 | ATR: 3.16
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:27] O:7016.75 H:7017.50 L:7015.50 C:7015.50 V:870.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.50 🔻 7015.50
+  📡 RSI: 35.9 | MACD: -3.64 | ATR: 3.16
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:28] O:7015.50 H:7016.75 L:7014.50 C:7015.50 V:669.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.50 🔻 7015.50
+  📡 RSI: 45.2 | MACD: -3.57 | ATR: 2.98
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:29] O:7015.50 H:7021.50 L:7015.00 C:7021.25 V:1373.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7016.75 🔻 7014.50
+  📡 RSI: 49.3 | MACD: -3.01 | ATR: 3.09
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:30] O:7021.25 H:7022.00 L:7017.75 C:7018.75 V:1517.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.50 🔻 7015.00
+  📡 RSI: 42.1 | MACD: -2.74 | ATR: 3.21
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:31] O:7018.75 H:7020.75 L:7017.25 C:7019.75 V:1003.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7022.00 🔻 7017.75
+  📡 RSI: 48.0 | MACD: -2.42 | ATR: 3.29
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:32] O:7019.50 H:7021.00 L:7016.00 C:7017.25 V:1037.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7020.75 🔻 7017.25
+  📡 RSI: 39.5 | MACD: -2.34 | ATR: 3.43
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:33] O:7017.25 H:7017.75 L:7015.50 C:7015.50 V:942.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7021.00 🔻 7016.00
+  📡 RSI: 38.1 | MACD: -2.39 | ATR: 3.41
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:34] O:7015.50 H:7015.50 L:7012.75 C:7013.00 V:847.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.75 🔻 7015.50
+  📡 RSI: 36.8 | MACD: -2.60 | ATR: 3.34
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:35] O:7013.25 H:7015.25 L:7012.50 C:7015.00 V:822.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7015.50 🔻 7012.75
+  📡 RSI: 44.9 | MACD: -2.57 | ATR: 3.38
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:36] O:7015.00 H:7015.75 L:7012.25 C:7013.25 V:873.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7015.25 🔻 7012.50
+  📡 RSI: 42.6 | MACD: -2.67 | ATR: 3.36
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:37] O:7013.50 H:7014.50 L:7012.50 C:7013.50 V:985.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7015.75 🔻 7012.25
+  📡 RSI: 45.1 | MACD: -2.69 | ATR: 3.27
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:38] O:7014.00 H:7016.50 L:7013.75 C:7016.00 V:1336.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7014.50 🔻 7012.50
+  📡 RSI: 51.0 | MACD: -2.47 | ATR: 3.27
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:39] O:7016.25 H:7016.75 L:7014.50 C:7016.50 V:799.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7016.50 🔻 7013.75
+  📡 RSI: 50.5 | MACD: -2.24 | ATR: 3.14
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:40] O:7016.75 H:7017.25 L:7013.50 C:7014.00 V:1141.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7016.75 🔻 7014.50
+  📡 RSI: 44.9 | MACD: -2.23 | ATR: 3.27
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:41] O:7014.00 H:7014.75 L:7013.00 C:7013.25 V:736.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.25 🔻 7013.50
+  📡 RSI: 45.7 | MACD: -2.26 | ATR: 3.25
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:42] O:7013.25 H:7014.50 L:7013.00 C:7014.25 V:752.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7014.75 🔻 7013.00
+  📡 RSI: 47.7 | MACD: -2.17 | ATR: 3.20
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:43] O:7014.50 H:7015.75 L:7013.50 C:7015.25 V:949.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7014.50 🔻 7013.00
+  📡 RSI: 36.7 | MACD: -2.00 | ATR: 2.89
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:44] O:7015.25 H:7016.00 L:7014.00 C:7014.75 V:898.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7015.75 🔻 7013.50
+  📡 RSI: 40.2 | MACD: -1.88 | ATR: 2.73
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:45] O:7014.50 H:7017.00 L:7014.25 C:7016.00 V:1163.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7016.00 🔻 7014.00
+  📡 RSI: 41.0 | MACD: -1.67 | ATR: 2.68
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:46] O:7016.00 H:7016.75 L:7014.00 C:7014.50 V:997.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.00 🔻 7014.25
+  📡 RSI: 43.0 | MACD: -1.60 | ATR: 2.52
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:47] O:7014.50 H:7019.25 L:7014.25 C:7019.25 V:1506.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7016.75 🔻 7014.00
+  📡 RSI: 58.2 | MACD: -1.15 | ATR: 2.71
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:48] O:7019.25 H:7020.25 L:7015.00 C:7016.25 V:1174.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7019.25 🔻 7014.25
+  📡 RSI: 57.0 | MACD: -1.03 | ATR: 2.89
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:49] O:7016.25 H:7017.50 L:7014.50 C:7015.25 V:1249.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7020.25 🔻 7015.00
+  📡 RSI: 50.6 | MACD: -1.00 | ATR: 2.91
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:50] O:7015.50 H:7020.25 L:7011.00 C:7012.50 V:3279.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7017.50 🔻 7014.50
+  📡 RSI: 48.4 | MACD: -1.18 | ATR: 3.32
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:51] O:7012.75 H:7012.75 L:7008.75 C:7009.50 V:2917.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7020.25 🔻 7011.00
+  📡 RSI: 42.3 | MACD: -1.55 | ATR: 3.46
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:52] O:7009.75 H:7012.50 L:7009.50 C:7011.25 V:1405.0
+  📈 Trend: strong_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7012.75 🔻 7008.75
+  📡 RSI: 40.6 | MACD: -1.69 | ATR: 3.46
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:53] O:7011.50 H:7014.25 L:7011.00 C:7011.00 V:1604.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7012.50 🔻 7009.50
+  📡 RSI: 39.0 | MACD: -1.79 | ATR: 3.54
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:54] O:7011.00 H:7013.75 L:7010.50 C:7011.50 V:2242.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7014.25 🔻 7011.00
+  📡 RSI: 44.6 | MACD: -1.81 | ATR: 3.50
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:55] O:7011.50 H:7011.50 L:7002.25 C:7002.75 V:4560.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7013.75 🔻 7010.50
+  📡 RSI: 33.1 | MACD: -2.51 | ATR: 4.04
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:56] O:7002.75 H:7005.00 L:7001.75 C:7001.75 V:2285.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7011.50 🔻 7002.25
+  📡 RSI: 29.8 | MACD: -3.10 | ATR: 4.16
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:57] O:7001.75 H:7002.25 L:6998.75 C:6999.25 V:4050.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7005.00 🔻 7001.75
+  📡 RSI: 25.4 | MACD: -3.73 | ATR: 4.25
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:58] O:6999.00 H:6999.50 L:6995.50 C:6998.00 V:4335.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7002.25 🔻 6998.75
+  📡 RSI: 24.8 | MACD: -4.28 | ATR: 4.39
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 14:59] O:6998.00 H:7000.50 L:6986.25 C:6986.75 V:27836.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.090% | 🔺 6999.50 🔻 6995.50
+  📡 RSI: 16.2 | MACD: -5.56 | ATR: 5.21
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:00] O:6986.75 H:6990.50 L:6981.50 C:6984.75 V:8500.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.097% | 🔺 7000.50 🔻 6986.25
+  📡 RSI: 16.0 | MACD: -6.66 | ATR: 5.66
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:01] O:6984.75 H:6984.75 L:6977.00 C:6984.25 V:2920.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.101% | 🔺 6990.50 🔻 6981.50
+  📡 RSI: 5.7 | MACD: -7.49 | ATR: 5.86
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:02] O:6983.75 H:6989.25 L:6983.75 C:6989.25 V:2060.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.101% | 🔺 6984.75 🔻 6977.00
+  📡 RSI: 17.5 | MACD: -7.65 | ATR: 5.88
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:03] O:6989.25 H:6992.50 L:6988.50 C:6991.75 V:2354.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.102% | 🔺 6989.25 🔻 6983.75
+  📡 RSI: 22.7 | MACD: -7.49 | ATR: 5.95
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:04] O:6992.00 H:6995.00 L:6992.00 C:6993.00 V:847.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.095% | 🔺 6992.50 🔻 6988.50
+  📡 RSI: 26.5 | MACD: -7.18 | ATR: 5.52
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:05] O:6993.00 H:7000.00 L:6993.00 C:7000.00 V:1308.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.098% | 🔺 6995.00 🔻 6992.00
+  📡 RSI: 39.6 | MACD: -6.30 | ATR: 5.73
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:06] O:7000.25 H:7002.75 L:7000.25 C:7001.50 V:953.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.098% | 🔺 7000.00 🔻 6993.00
+  📡 RSI: 39.2 | MACD: -5.42 | ATR: 5.71
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:07] O:7001.50 H:7002.00 L:6997.75 C:6999.75 V:834.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.099% | 🔺 7002.75 🔻 7000.25
+  📡 RSI: 38.0 | MACD: -4.80 | ATR: 5.79
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:08] O:6999.75 H:7002.25 L:6998.50 C:7002.25 V:587.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.100% | 🔺 7002.00 🔻 6997.75
+  📡 RSI: 40.5 | MACD: -4.07 | ATR: 5.82
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:09] O:7002.50 H:7006.75 L:7002.50 C:7006.75 V:804.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.094% | 🔺 7002.25 🔻 6998.50
+  📡 RSI: 54.5 | MACD: -3.08 | ATR: 5.48
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:10] O:7006.75 H:7009.25 L:7005.00 C:7007.50 V:1295.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.095% | 🔺 7006.75 🔻 7002.50
+  📡 RSI: 56.5 | MACD: -2.22 | ATR: 5.55
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:11] O:7007.50 H:7009.00 L:7006.25 C:7007.75 V:582.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.094% | 🔺 7009.25 🔻 7005.00
+  📡 RSI: 60.1 | MACD: -1.50 | ATR: 5.50
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:12] O:7007.75 H:7008.75 L:7006.25 C:7007.00 V:576.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.092% | 🔺 7009.00 🔻 7006.25
+  📡 RSI: 60.8 | MACD: -0.98 | ATR: 5.39
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:13] O:7006.75 H:7007.00 L:7005.25 C:7005.75 V:393.0
+  📈 Trend: strong_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7008.75 🔻 7006.25
+  📡 RSI: 80.2 | MACD: -0.65 | ATR: 4.50
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:14] O:7006.00 H:7007.50 L:7004.75 C:7004.75 V:645.0
+  📈 Trend: strong_bearish (raw: moderate_bearish) | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7007.00 🔻 7005.25
+  📡 RSI: 82.8 | MACD: -0.47 | ATR: 4.05
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:15] O:7005.00 H:7008.75 L:7005.00 C:7007.50 V:542.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7007.50 🔻 7004.75
+  📡 RSI: 85.5 | MACD: -0.11 | ATR: 3.79
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:16] O:7007.50 H:7008.25 L:7002.00 C:7005.00 V:623.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7008.75 🔻 7005.00
+  📡 RSI: 76.0 | MACD: -0.02 | ATR: 3.84
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:17] O:7005.00 H:7005.25 L:7001.75 C:7002.50 V:611.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7008.25 🔻 7002.00
+  📡 RSI: 67.8 | MACD: -0.15 | ATR: 3.80
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:18] O:7003.00 H:7004.00 L:7001.75 C:7002.75 V:332.0
+  📈 Trend: moderate_bearish | 🌍 Regime: trending_bearish
+  🗺️  Grid: 0.080% | 🔺 7005.25 🔻 7001.75
+  📡 RSI: 66.7 | MACD: -0.23 | ATR: 3.73
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:19] O:7002.75 H:7003.00 L:7001.00 C:7002.25 V:355.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7004.00 🔻 7001.75
+  📡 RSI: 54.9 | MACD: -0.33 | ATR: 3.38
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:20] O:7002.50 H:7003.75 L:7002.25 C:7003.25 V:249.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7003.00 🔻 7001.00
+  📡 RSI: 53.9 | MACD: -0.33 | ATR: 3.29
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:21] O:7003.25 H:7003.50 L:7002.00 C:7003.25 V:249.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7003.75 🔻 7002.25
+  📡 RSI: 58.5 | MACD: -0.32 | ATR: 3.09
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:22] O:7003.00 H:7004.25 L:7002.25 C:7002.50 V:287.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7003.50 🔻 7002.00
+  📡 RSI: 50.7 | MACD: -0.37 | ATR: 2.96
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:23] O:7002.75 H:7003.75 L:7000.50 C:7002.00 V:515.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7004.25 🔻 7002.25
+  📡 RSI: 33.9 | MACD: -0.44 | ATR: 2.88
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:24] O:7002.00 H:7004.25 L:7002.00 C:7003.25 V:339.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7003.75 🔻 7000.50
+  📡 RSI: 36.1 | MACD: -0.40 | ATR: 2.73
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:25] O:7003.00 H:7003.75 L:7002.25 C:7003.50 V:319.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7004.25 🔻 7002.00
+  📡 RSI: 36.1 | MACD: -0.34 | ATR: 2.64
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:26] O:7003.50 H:7004.50 L:7002.25 C:7003.00 V:212.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7003.75 🔻 7002.25
+  📡 RSI: 36.7 | MACD: -0.33 | ATR: 2.62
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:27] O:7002.75 H:7005.00 L:7002.00 C:7005.00 V:180.0
+  📈 Trend: moderate_bearish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7004.50 🔻 7002.25
+  📡 RSI: 47.6 | MACD: -0.15 | ATR: 2.71
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:28] O:7004.75 H:7008.50 L:7004.25 C:7007.50 V:481.0
+  📈 Trend: moderate_bearish (raw: moderate_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7005.00 🔻 7002.00
+  📡 RSI: 58.0 | MACD: 0.18 | ATR: 2.82
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:29] O:7007.50 H:7009.75 L:7007.50 C:7009.50 V:246.0
+  📈 Trend: moderate_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7008.50 🔻 7004.25
+  📡 RSI: 56.1 | MACD: 0.60 | ATR: 2.70
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:30] O:7009.00 H:7012.00 L:7009.00 C:7011.50 V:246.0
+  📈 Trend: moderate_bullish (raw: strong_bullish) | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7009.75 🔻 7007.50
+  📡 RSI: 70.3 | MACD: 1.08 | ATR: 2.46
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:31] O:7011.75 H:7012.00 L:7011.25 C:7011.25 V:172.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7012.00 🔻 7009.00
+  📡 RSI: 81.8 | MACD: 1.43 | ATR: 2.27
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:32] O:7011.50 H:7013.75 L:7011.25 C:7013.50 V:242.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7012.00 🔻 7011.25
+  📡 RSI: 84.1 | MACD: 1.86 | ATR: 2.29
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:33] O:7013.75 H:7014.00 L:7013.00 C:7013.00 V:225.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7013.75 🔻 7011.25
+  📡 RSI: 84.1 | MACD: 2.14 | ATR: 2.21
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:34] O:7013.25 H:7013.50 L:7011.25 C:7011.50 V:133.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7014.00 🔻 7013.00
+  📡 RSI: 75.4 | MACD: 2.22 | ATR: 2.27
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:35] O:7011.75 H:7012.50 L:7010.50 C:7012.00 V:237.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7013.50 🔻 7011.25
+  📡 RSI: 76.1 | MACD: 2.29 | ATR: 2.30
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:36] O:7012.25 H:7013.50 L:7012.00 C:7013.00 V:198.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7012.50 🔻 7010.50
+  📡 RSI: 80.9 | MACD: 2.40 | ATR: 2.27
+  📊 Filled: 0 | Pending: 0
+
+[2026-12-14 15:37] O:7013.50 H:7015.00 L:7012.75 C:7014.00 V:358.0
+  📈 Trend: strong_bullish | 🌍 Regime: ranging
+  🗺️  Grid: 0.080% | 🔺 7013.50 🔻 7012.00
+  📡 RSI: 84.3 | MACD: 2.54 | ATR: 2.20
+  📊 Filled: 0 | Pending: 0
+→ Real-time bars cancelled
+
+
+============================================================
+Stopped by user.
+============================================================
+
+Final Summary (SCALP mode):
+  Daily P&L: $-13,400.00
+  Open Positions: 0
+  Equity: $86,600.00
+
+  Log saved to: es_bot_20261214_092446.log
+✓ Disconnected from IBKR
